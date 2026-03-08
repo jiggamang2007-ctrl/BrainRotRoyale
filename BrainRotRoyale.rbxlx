@@ -1,0 +1,3548 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="13">
+		<Properties>
+			<float name="AirDensity">0.00120000006</float>
+			<float name="AirTurbulenceIntensity">0</float>
+			<bool name="AllowThirdPartySales">false</bool>
+			<token name="AuthorityMode">1</token>
+			<token name="AvatarUnificationMode">0</token>
+			<token name="ClientAnimatorThrottling">0</token>
+			<BinaryString name="CollisionGroupData">AQEABP////8HRGVmYXVsdA==</BinaryString>
+			<Ref name="CurrentCamera">RBX702E31F83D134A33AA7D838A32F16B50</Ref>
+			<double name="DistributedGameTime">0</double>
+			<token name="EnableSLIMAvatars">0</token>
+			<bool name="ExplicitAutoJoints">true</bool>
+			<bool name="FallHeightEnabled">true</bool>
+			<float name="FallenPartsDestroyHeight">-500</float>
+			<token name="FluidForces">0</token>
+			<Vector3 name="GlobalWind">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<float name="Gravity">196.199997</float>
+			<token name="IKControlConstraintSupport">0</token>
+			<token name="LayeredClothingCacheOptimizations">0</token>
+			<token name="LuauTypeCheckMode">0</token>
+			<token name="MeshPartHeadsAndAccessories">0</token>
+			<token name="ModelStreamingBehavior">0</token>
+			<token name="MoverConstraintRootBehavior">0</token>
+			<token name="NextGenerationReplication">0</token>
+			<token name="PathfindingUseImprovedSearch">0</token>
+			<token name="PhysicsImprovedSleep">0</token>
+			<token name="PhysicsSteppingMethod">0</token>
+			<token name="PlayerCharacterDestroyBehavior">0</token>
+			<token name="PlayerScriptsUseInputActionSystem">0</token>
+			<token name="PrimalPhysicsSolver">0</token>
+			<token name="RejectCharacterDeletions">0</token>
+			<token name="RenderingCacheOptimizations">0</token>
+			<token name="ReplicateInstanceDestroySetting">0</token>
+			<token name="Retargeting">0</token>
+			<token name="SandboxedInstanceMode">0</token>
+			<token name="SignalBehavior2">0</token>
+			<token name="StreamOutBehavior">0</token>
+			<bool name="StreamingEnabled">false</bool>
+			<token name="StreamingIntegrityMode">0</token>
+			<int name="StreamingMinRadius">64</int>
+			<int name="StreamingTargetRadius">1024</int>
+			<bool name="TerrainWeldsFixed">true</bool>
+			<token name="TouchEventsUseCollisionGroups">0</token>
+			<bool name="TouchesUseCollisionGroups">false</bool>
+			<token name="UseFixedSimulation">0</token>
+			<token name="UseNewLuauTypeSolver">2</token>
+			<token name="LevelOfDetail">0</token>
+			<CoordinateFrame name="ModelMeshCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<Vector3 name="ModelMeshSize">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<token name="ModelStreamingMode">0</token>
+			<bool name="NeedsPivotMigration">false</bool>
+			<Ref name="PrimaryPart">null</Ref>
+			<float name="ScaleFactor">1</float>
+			<SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<OptionalCoordinateFrame name="WorldPivotData"></OptionalCoordinateFrame>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Workspace</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000002</UniqueId>
+		</Properties>
+		<Item class="Terrain" referent="RBX558BC887BB4641458F5CE5F743CF0DF3">
+			<Properties>
+				<token name="AcquisitionMethod">0</token>
+				<bool name="Decoration">false</bool>
+				<float name="GrassLength">0.699999988</float>
+				<BinaryString name="MaterialColors"><![CDATA[AAAAAAAAan8/P39rf2Y/ilY+j35fi21PZmxvZbDqw8faiVpHOi4kHh4lZlw76JxKc3trhHta
+gcLgc4RKxr21zq2UlJSM]]></BinaryString>
+				<BinaryString name="PhysicsGrid">AgMAAAAAAAAAAAAAAAA=</BinaryString>
+				<BinaryString name="SmoothGrid">AQU=</BinaryString>
+				<bool name="SmoothVoxelsUpgraded">false</bool>
+				<Color3 name="WaterColor">
+					<R>0.0500000007</R>
+					<G>0.330000013</G>
+					<B>0.360000014</B>
+				</Color3>
+				<float name="WaterReflectance">1</float>
+				<float name="WaterTransparency">0.300000012</float>
+				<float name="WaterWaveSize">0.150000006</float>
+				<float name="WaterWaveSpeed">10</float>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>2044</X>
+					<Y>252</Y>
+					<Z>2044</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Terrain</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b4</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Camera" referent="RBX702E31F83D134A33AA7D838A32F16B50">
+			<Properties>
+				<CoordinateFrame name="CFrame">
+					<X>3.21315002</X>
+					<Y>57.6828613</Y>
+					<Z>84.7663269</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>-0</R02>
+					<R10>-0</R10>
+					<R11>0.780868769</R11>
+					<R12>0.624695003</R12>
+					<R20>0</R20>
+					<R21>-0.624695003</R21>
+					<R22>0.780868769</R22>
+				</CoordinateFrame>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<float name="FieldOfView">70</float>
+				<token name="FieldOfViewMode">0</token>
+				<CoordinateFrame name="Focus">
+					<X>3.21315002</X>
+					<Y>37.6828651</Y>
+					<Z>59.7663307</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="HeadLocked">true</bool>
+				<float name="HeadScale">1</float>
+				<bool name="VRTiltAndRollEnabled">false</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Camera</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003ba</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="TimerService" referent="RBXDA15AEBB2C2841F596EE291FB8E34A58">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TimerService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000330</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SoundService" referent="RBX7940AED09C2B45C496D1B52445AA9F0A">
+		<Properties>
+			<bool name="AcousticSimulationEnabled">false</bool>
+			<token name="AmbientReverb">0</token>
+			<token name="AudioApiByDefault">0</token>
+			<token name="CharacterSoundsUseNewApi">0</token>
+			<token name="DefaultListenerLocation">0</token>
+			<float name="DistanceFactor">3.32999992</float>
+			<float name="DopplerScale">1</float>
+			<bool name="IsNewExpForAudioApiByDefault">false</bool>
+			<bool name="RespectFilteringEnabled">false</bool>
+			<float name="RolloffScale">1</float>
+			<token name="VolumetricAudio">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SoundService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000331</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoCaptureService" referent="RBXB8DA896FA06840D9B8AAC879590E646C">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoCaptureService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000033d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="NonReplicatedCSGDictionaryService" referent="RBX9BDAFC1BED5E41D9809DD9156C38388A">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">NonReplicatedCSGDictionaryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000033e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CSGDictionaryService" referent="RBX7A8A3BF3F1F349E9ACAC151FE70A1E74">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CSGDictionaryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000033f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Chat" referent="RBX5CE01AA8A7BA459CA3434D36598C057B">
+		<Properties>
+			<bool name="BubbleChatEnabled">false</bool>
+			<bool name="IsAutoMigrated">false</bool>
+			<bool name="LoadDefaultChat">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Chat</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000345</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Players" referent="RBXB8BC8F0945A245ACB73D4A19755042E9">
+		<Properties>
+			<bool name="BanningEnabled">true</bool>
+			<bool name="CharacterAutoLoads">true</bool>
+			<int name="MaxPlayersInternal">12</int>
+			<int name="PreferredPlayersInternal">0</int>
+			<float name="RespawnTime">5</float>
+			<bool name="UseStrafingAnimations">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Players</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000347</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedFirst" referent="RBX0807D6F267E944DD847BE791F3667EF8">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedFirst</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000034a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TweenService" referent="RBXB942A914B8F040EB880823913236DFD4">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TweenService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000034c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="MaterialService" referent="RBXC3B5F1B905A84E83BBF608057EEAC77E">
+		<Properties>
+			<string name="AsphaltName">Asphalt</string>
+			<string name="BasaltName">Basalt</string>
+			<string name="BrickName">Brick</string>
+			<string name="CardboardName">Cardboard</string>
+			<string name="CarpetName">Carpet</string>
+			<string name="CeramicTilesName">CeramicTiles</string>
+			<string name="ClayRoofTilesName">ClayRoofTiles</string>
+			<string name="CobblestoneName">Cobblestone</string>
+			<string name="ConcreteName">Concrete</string>
+			<string name="CorrodedMetalName">CorrodedMetal</string>
+			<string name="CrackedLavaName">CrackedLava</string>
+			<string name="DiamondPlateName">DiamondPlate</string>
+			<string name="FabricName">Fabric</string>
+			<string name="FoilName">Foil</string>
+			<string name="GlacierName">Glacier</string>
+			<string name="GraniteName">Granite</string>
+			<string name="GrassName">Grass</string>
+			<string name="GroundName">Ground</string>
+			<string name="IceName">Ice</string>
+			<string name="LeafyGrassName">LeafyGrass</string>
+			<string name="LeatherName">Leather</string>
+			<string name="LimestoneName">Limestone</string>
+			<string name="MarbleName">Marble</string>
+			<string name="MetalName">Metal</string>
+			<string name="MudName">Mud</string>
+			<string name="PavementName">Pavement</string>
+			<string name="PebbleName">Pebble</string>
+			<string name="PlasterName">Plaster</string>
+			<string name="PlasticName">Plastic</string>
+			<string name="RockName">Rock</string>
+			<string name="RoofShinglesName">RoofShingles</string>
+			<string name="RubberName">Rubber</string>
+			<string name="SaltName">Salt</string>
+			<string name="SandName">Sand</string>
+			<string name="SandstoneName">Sandstone</string>
+			<string name="SlateName">Slate</string>
+			<string name="SmoothPlasticName">SmoothPlastic</string>
+			<string name="SnowName">Snow</string>
+			<bool name="Use2022MaterialsXml">false</bool>
+			<string name="WoodName">Wood</string>
+			<string name="WoodPlanksName">WoodPlanks</string>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">MaterialService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000034d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TextChatService" referent="RBX9CFCB6D81E754A999DB7F72D9864DCD4">
+		<Properties>
+			<bool name="ChatTranslationFTUXShown">true</bool>
+			<bool name="ChatTranslationToggleEnabled">false</bool>
+			<token name="ChatVersion">0</token>
+			<bool name="CreateDefaultCommands">true</bool>
+			<bool name="CreateDefaultTextChannels">true</bool>
+			<bool name="HasSeenDeprecationDialog">false</bool>
+			<bool name="IsLegacyChatDisabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TextChatService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000034e</UniqueId>
+		</Properties>
+		<Item class="ChatWindowConfiguration" referent="RBX593F44B411394AC183BA76A519A5CDB0">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2999999999999999889</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<float name="HeightScale">1</float>
+				<token name="HorizontalAlignment">1</token>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<token name="VerticalAlignment">1</token>
+				<float name="WidthScale">1</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatWindowConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b6</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChatInputBarConfiguration" referent="RBX1EBCA43426064C1BABAD07E6E46F4351">
+			<Properties>
+				<bool name="AutocompleteEnabled">true</bool>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2000000000000000111</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<token name="KeyboardKeyCode">47</token>
+				<Color3 name="PlaceholderColor3">
+					<R>0.698039234</R>
+					<G>0.698039234</G>
+					<B>0.698039234</B>
+				</Color3>
+				<Ref name="TargetTextChannel">null</Ref>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatInputBarConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b7</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BubbleChatConfiguration" referent="RBXCE210DD307064D58A2630A7492709EEC">
+			<Properties>
+				<string name="AdorneeName">HumanoidRootPart</string>
+				<Color3 name="BackgroundColor3">
+					<R>0.980392158</R>
+					<G>0.980392158</G>
+					<B>0.980392158</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.10000000000000000555</double>
+				<float name="BubbleDuration">15</float>
+				<float name="BubblesSpacing">6</float>
+				<bool name="Enabled">true</bool>
+				<token name="Font">18</token>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<Vector3 name="LocalPlayerStudsOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="MaxBubbles">3</float>
+				<float name="MaxDistance">100</float>
+				<float name="MinimizeDistance">40</float>
+				<bool name="TailVisible">true</bool>
+				<Color3 name="TextColor3">
+					<R>0.223529413</R>
+					<G>0.23137255</G>
+					<B>0.239215687</B>
+				</Color3>
+				<int64 name="TextSize">16</int64>
+				<float name="VerticalStudsOffset">0</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">BubbleChatConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b8</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChannelTabsConfiguration" referent="RBX1E7911AC53C14CCEBC68773BFEAC4C67">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0</double>
+				<bool name="Enabled">false</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>700</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Bold.otf</url></CachedFaceId>
+				</Font>
+				<Color3 name="HoverBackgroundColor3">
+					<R>0.490196079</R>
+					<G>0.490196079</G>
+					<B>0.490196079</B>
+				</Color3>
+				<Color3 name="SelectedTabTextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<Color3 name="TextColor3">
+					<R>0.686274529</R>
+					<G>0.686274529</G>
+					<B>0.686274529</B>
+				</Color3>
+				<int64 name="TextSize">18</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">1</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChannelTabsConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b9</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="PermissionsService" referent="RBX516B655B92DE4B7EA277546C2161DA40">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PermissionsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000350</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PlayerEmulatorService" referent="RBXD756B50308314B03827D6F95C7DAC232">
+		<Properties>
+			<bool name="CustomPoliciesEnabled">false</bool>
+			<string name="EmulatedCountryCode"></string>
+			<string name="EmulatedGameLocale"></string>
+			<bool name="PlayerEmulationEnabled">false</bool>
+			<bool name="PseudolocalizationEnabled">false</bool>
+			<BinaryString name="SerializedEmulatedPolicyInfo"></BinaryString>
+			<int name="TextElongationFactor">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PlayerEmulatorService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000351</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StudioData" referent="RBXB0D3124F47FC4D46ACDE6F24342ACDA6">
+		<Properties>
+			<bool name="EnableScriptCollabByDefaultOnLoad">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StudioData</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000355</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterPlayer" referent="8">
+		<Properties>
+			<bool name="AllowCustomAnimations">true</bool>
+			<bool name="AutoJumpEnabled">true</bool>
+			<token name="AvatarJointUpgrade_SerializedRollout">0</token>
+			<float name="CameraMaxZoomDistance">400</float>
+			<float name="CameraMinZoomDistance">0.5</float>
+			<token name="CameraMode">0</token>
+			<bool name="CharacterBreakJointsOnDeath">true</bool>
+			<float name="CharacterJumpHeight">7.19999981</float>
+			<float name="CharacterJumpPower">50</float>
+			<float name="CharacterMaxSlopeAngle">89</float>
+			<bool name="CharacterUseJumpPower">true</bool>
+			<float name="CharacterWalkSpeed">16</float>
+			<bool name="ClassicDeath">true</bool>
+			<bool name="CreateDefaultPlayerModule">true</bool>
+			<token name="DevCameraOcclusionMode">0</token>
+			<token name="DevComputerCameraMovementMode">0</token>
+			<token name="DevComputerMovementMode">0</token>
+			<token name="DevTouchCameraMovementMode">0</token>
+			<token name="DevTouchMovementMode">0</token>
+			<token name="EnableDynamicHeads">0</token>
+			<bool name="EnableMouseLockOption">true</bool>
+			<int64 name="GameSettingsAssetIDFace">0</int64>
+			<int64 name="GameSettingsAssetIDHead">0</int64>
+			<int64 name="GameSettingsAssetIDLeftArm">0</int64>
+			<int64 name="GameSettingsAssetIDLeftLeg">0</int64>
+			<int64 name="GameSettingsAssetIDPants">0</int64>
+			<int64 name="GameSettingsAssetIDRightArm">0</int64>
+			<int64 name="GameSettingsAssetIDRightLeg">0</int64>
+			<int64 name="GameSettingsAssetIDShirt">0</int64>
+			<int64 name="GameSettingsAssetIDTeeShirt">0</int64>
+			<int64 name="GameSettingsAssetIDTorso">0</int64>
+			<token name="GameSettingsAvatar">1</token>
+			<token name="GameSettingsR15Collision">0</token>
+			<NumberRange name="GameSettingsScaleRangeBodyType">0 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeHead">0.95 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeHeight">0.9 1.05 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeProportion">0 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeWidth">0.7 1 </NumberRange>
+			<float name="HealthDisplayDistance">100</float>
+			<bool name="LoadCharacterAppearance">true</bool>
+			<token name="LoadCharacterLayeredClothing">0</token>
+			<token name="LuaCharacterController">0</token>
+			<float name="NameDisplayDistance">100</float>
+			<bool name="UserEmotesEnabled">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPlayer</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000357</UniqueId>
+		</Properties>
+		<Item class="StarterPlayerScripts" referent="9">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterPlayerScripts</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003af</UniqueId>
+			</Properties>
+			<Item class="Folder" referent="10">
+				<Properties>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Controllers</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b0</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="11">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- BrainRot Royale - Main Client Script
+-- Handles UI, input, and client-side game display
+
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local TroopData = require(ReplicatedStorage:WaitForChild("TroopData"))
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+local mouse = player:GetMouse()
+local camera = workspace.CurrentCamera
+
+-- Wait for server to create remotes folder, then get all remotes
+local remotesFolder = ReplicatedStorage:WaitForChild("Remotes", 30)
+
+local function getRemote(name)
+	if remotesFolder then
+		return remotesFolder:WaitForChild(name, 5)
+	end
+	return nil
+end
+
+-- Game state
+local gameState = {
+	inMatch = false,
+	playerNum = nil,
+	elixir = 5,
+	hand = {},
+	nextCard = nil,
+	selectedCard = nil,
+	selectedIndex = nil,
+	crowns = {0, 0},
+	timeRemaining = 180,
+	overtime = false,
+}
+
+-- ===================== UI CREATION =====================
+
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = "BrainRotRoyaleUI"
+screenGui.ResetOnSpawn = false
+screenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+screenGui.Parent = playerGui
+
+-- Main Menu
+local menuFrame = Instance.new("Frame")
+menuFrame.Name = "Menu"
+menuFrame.Size = UDim2.new(1, 0, 1, 0)
+menuFrame.BackgroundColor3 = Color3.fromRGB(20, 20, 40)
+menuFrame.Parent = screenGui
+
+local title = Instance.new("TextLabel")
+title.Size = UDim2.new(0.8, 0, 0.15, 0)
+title.Position = UDim2.new(0.1, 0, 0.1, 0)
+title.BackgroundTransparency = 1
+title.Text = "BRAINROT ROYALE"
+title.TextColor3 = Color3.fromRGB(255, 215, 0)
+title.TextScaled = true
+title.Font = Enum.Font.GothamBlack
+title.Parent = menuFrame
+
+local subtitle = Instance.new("TextLabel")
+subtitle.Size = UDim2.new(0.6, 0, 0.06, 0)
+subtitle.Position = UDim2.new(0.2, 0, 0.26, 0)
+subtitle.BackgroundTransparency = 1
+subtitle.Text = "Deploy your brainrot army and destroy enemy towers!"
+subtitle.TextColor3 = Color3.fromRGB(200, 200, 200)
+subtitle.TextScaled = true
+subtitle.Font = Enum.Font.Gotham
+subtitle.Parent = menuFrame
+
+local playButton = Instance.new("TextButton")
+playButton.Name = "PlayButton"
+playButton.Size = UDim2.new(0.3, 0, 0.08, 0)
+playButton.Position = UDim2.new(0.35, 0, 0.4, 0)
+playButton.BackgroundColor3 = Color3.fromRGB(50, 200, 50)
+playButton.Text = "FIND MATCH"
+playButton.TextColor3 = Color3.new(1, 1, 1)
+playButton.TextScaled = true
+playButton.Font = Enum.Font.GothamBold
+playButton.Parent = menuFrame
+
+local corner = Instance.new("UICorner")
+corner.CornerRadius = UDim.new(0, 8)
+corner.Parent = playButton
+
+local statusLabel = Instance.new("TextLabel")
+statusLabel.Name = "Status"
+statusLabel.Size = UDim2.new(0.6, 0, 0.05, 0)
+statusLabel.Position = UDim2.new(0.2, 0, 0.5, 0)
+statusLabel.BackgroundTransparency = 1
+statusLabel.Text = ""
+statusLabel.TextColor3 = Color3.fromRGB(255, 255, 100)
+statusLabel.TextScaled = true
+statusLabel.Font = Enum.Font.Gotham
+statusLabel.Parent = menuFrame
+
+-- Show connection status
+if not remotesFolder then
+	statusLabel.Text = "ERROR: Server not responding. Restart the test."
+	statusLabel.TextColor3 = Color3.fromRGB(255, 50, 50)
+end
+
+-- Troop info panel on menu
+local troopInfoFrame = Instance.new("ScrollingFrame")
+troopInfoFrame.Name = "TroopInfo"
+troopInfoFrame.Size = UDim2.new(0.8, 0, 0.35, 0)
+troopInfoFrame.Position = UDim2.new(0.1, 0, 0.58, 0)
+troopInfoFrame.BackgroundColor3 = Color3.fromRGB(30, 30, 50)
+troopInfoFrame.ScrollBarThickness = 6
+troopInfoFrame.CanvasSize = UDim2.new(0, 0, 0, 0)
+troopInfoFrame.Parent = menuFrame
+
+local infoCorner = Instance.new("UICorner")
+infoCorner.CornerRadius = UDim.new(0, 8)
+infoCorner.Parent = troopInfoFrame
+
+local infoLayout = Instance.new("UIGridLayout")
+infoLayout.CellSize = UDim2.new(0, 150, 0, 100)
+infoLayout.CellPadding = UDim2.new(0, 8, 0, 8)
+infoLayout.SortOrder = Enum.SortOrder.Name
+infoLayout.Parent = troopInfoFrame
+
+local infoPadding = Instance.new("UIPadding")
+infoPadding.PaddingTop = UDim.new(0, 8)
+infoPadding.PaddingBottom = UDim.new(0, 8)
+infoPadding.PaddingLeft = UDim.new(0, 8)
+infoPadding.PaddingRight = UDim.new(0, 8)
+infoPadding.Parent = troopInfoFrame
+
+-- Populate troop cards in menu
+for troopId, data in pairs(TroopData) do
+	if type(data) ~= "table" or not data.name then continue end
+
+	local card = Instance.new("Frame")
+	card.Name = troopId
+	card.BackgroundColor3 = data.color:Lerp(Color3.new(0, 0, 0), 0.5)
+	card.Parent = troopInfoFrame
+
+	local cardCorner = Instance.new("UICorner")
+	cardCorner.CornerRadius = UDim.new(0, 6)
+	cardCorner.Parent = card
+
+	local nameL = Instance.new("TextLabel")
+	nameL.Size = UDim2.new(1, 0, 0.3, 0)
+	nameL.BackgroundTransparency = 1
+	nameL.Text = data.name
+	nameL.TextColor3 = Color3.new(1, 1, 1)
+	nameL.TextScaled = true
+	nameL.Font = Enum.Font.GothamBold
+	nameL.Parent = card
+
+	local statsL = Instance.new("TextLabel")
+	statsL.Size = UDim2.new(1, 0, 0.5, 0)
+	statsL.Position = UDim2.new(0, 0, 0.3, 0)
+	statsL.BackgroundTransparency = 1
+	statsL.Text = string.format("Cost: %d | HP: %d\nDMG: %d | SPD: %d", data.cost, data.hp, data.damage, data.moveSpeed)
+	statsL.TextColor3 = Color3.fromRGB(200, 200, 200)
+	statsL.TextScaled = true
+	statsL.Font = Enum.Font.Gotham
+	statsL.Parent = card
+
+	local costBadge = Instance.new("TextLabel")
+	costBadge.Size = UDim2.new(0.25, 0, 0.2, 0)
+	costBadge.Position = UDim2.new(0.73, 0, 0.78, 0)
+	costBadge.BackgroundColor3 = Color3.fromRGB(180, 50, 220)
+	costBadge.Text = tostring(data.cost)
+	costBadge.TextColor3 = Color3.new(1, 1, 1)
+	costBadge.TextScaled = true
+	costBadge.Font = Enum.Font.GothamBold
+	costBadge.Parent = card
+
+	local costCorner2 = Instance.new("UICorner")
+	costCorner2.CornerRadius = UDim.new(0.5, 0)
+	costCorner2.Parent = costBadge
+end
+
+-- Update canvas size for scroll
+task.defer(function()
+	local contentSize = infoLayout.AbsoluteContentSize
+	troopInfoFrame.CanvasSize = UDim2.new(0, 0, 0, contentSize.Y + 20)
+end)
+
+-- ===================== HUD (in-match) =====================
+
+local hudFrame = Instance.new("Frame")
+hudFrame.Name = "HUD"
+hudFrame.Size = UDim2.new(1, 0, 1, 0)
+hudFrame.BackgroundTransparency = 1
+hudFrame.Visible = false
+hudFrame.Parent = screenGui
+
+-- Timer display
+local timerLabel = Instance.new("TextLabel")
+timerLabel.Name = "Timer"
+timerLabel.Size = UDim2.new(0.15, 0, 0.06, 0)
+timerLabel.Position = UDim2.new(0.425, 0, 0.01, 0)
+timerLabel.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+timerLabel.BackgroundTransparency = 0.5
+timerLabel.Text = "3:00"
+timerLabel.TextColor3 = Color3.new(1, 1, 1)
+timerLabel.TextScaled = true
+timerLabel.Font = Enum.Font.GothamBold
+timerLabel.Parent = hudFrame
+
+local timerCorner = Instance.new("UICorner")
+timerCorner.CornerRadius = UDim.new(0, 8)
+timerCorner.Parent = timerLabel
+
+-- Crown display
+local crownFrame = Instance.new("Frame")
+crownFrame.Name = "Crowns"
+crownFrame.Size = UDim2.new(0.3, 0, 0.05, 0)
+crownFrame.Position = UDim2.new(0.35, 0, 0.075, 0)
+crownFrame.BackgroundTransparency = 1
+crownFrame.Parent = hudFrame
+
+local p1Crowns = Instance.new("TextLabel")
+p1Crowns.Name = "P1Crowns"
+p1Crowns.Size = UDim2.new(0.4, 0, 1, 0)
+p1Crowns.BackgroundTransparency = 1
+p1Crowns.Text = "[BLUE] 0"
+p1Crowns.TextColor3 = Color3.fromRGB(80, 150, 255)
+p1Crowns.TextScaled = true
+p1Crowns.Font = Enum.Font.GothamBold
+p1Crowns.Parent = crownFrame
+
+local vsLabel = Instance.new("TextLabel")
+vsLabel.Size = UDim2.new(0.2, 0, 1, 0)
+vsLabel.Position = UDim2.new(0.4, 0, 0, 0)
+vsLabel.BackgroundTransparency = 1
+vsLabel.Text = "VS"
+vsLabel.TextColor3 = Color3.new(1, 1, 1)
+vsLabel.TextScaled = true
+vsLabel.Font = Enum.Font.GothamBlack
+vsLabel.Parent = crownFrame
+
+local p2Crowns = Instance.new("TextLabel")
+p2Crowns.Name = "P2Crowns"
+p2Crowns.Size = UDim2.new(0.4, 0, 1, 0)
+p2Crowns.Position = UDim2.new(0.6, 0, 0, 0)
+p2Crowns.BackgroundTransparency = 1
+p2Crowns.Text = "0 [RED]"
+p2Crowns.TextColor3 = Color3.fromRGB(255, 80, 80)
+p2Crowns.TextScaled = true
+p2Crowns.Font = Enum.Font.GothamBold
+p2Crowns.Parent = crownFrame
+
+-- Elixir bar
+local elixirFrame = Instance.new("Frame")
+elixirFrame.Name = "ElixirBar"
+elixirFrame.Size = UDim2.new(0.5, 0, 0.04, 0)
+elixirFrame.Position = UDim2.new(0.25, 0, 0.88, 0)
+elixirFrame.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+elixirFrame.Parent = hudFrame
+
+local elixirCorner = Instance.new("UICorner")
+elixirCorner.CornerRadius = UDim.new(0, 6)
+elixirCorner.Parent = elixirFrame
+
+local elixirFill = Instance.new("Frame")
+elixirFill.Name = "Fill"
+elixirFill.Size = UDim2.new(0.5, 0, 1, 0)
+elixirFill.BackgroundColor3 = Color3.fromRGB(180, 50, 220)
+elixirFill.Parent = elixirFrame
+
+local elixirFillCorner = Instance.new("UICorner")
+elixirFillCorner.CornerRadius = UDim.new(0, 6)
+elixirFillCorner.Parent = elixirFill
+
+local elixirText = Instance.new("TextLabel")
+elixirText.Name = "ElixirText"
+elixirText.Size = UDim2.new(1, 0, 1, 0)
+elixirText.BackgroundTransparency = 1
+elixirText.Text = "5 / 10"
+elixirText.TextColor3 = Color3.new(1, 1, 1)
+elixirText.TextScaled = true
+elixirText.Font = Enum.Font.GothamBold
+elixirText.ZIndex = 3
+elixirText.Parent = elixirFrame
+
+-- Card hand (bottom of screen)
+local cardFrame = Instance.new("Frame")
+cardFrame.Name = "CardHand"
+cardFrame.Size = UDim2.new(0.5, 0, 0.12, 0)
+cardFrame.Position = UDim2.new(0.19, 0, 0.92, 0)
+cardFrame.BackgroundTransparency = 1
+cardFrame.Parent = hudFrame
+
+local cardLayout = Instance.new("UIListLayout")
+cardLayout.FillDirection = Enum.FillDirection.Horizontal
+cardLayout.Padding = UDim.new(0, 8)
+cardLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+cardLayout.Parent = cardFrame
+
+-- Next card indicator
+local nextCardFrame = Instance.new("Frame")
+nextCardFrame.Name = "NextCard"
+nextCardFrame.Size = UDim2.new(0.07, 0, 0.1, 0)
+nextCardFrame.Position = UDim2.new(0.72, 0, 0.93, 0)
+nextCardFrame.BackgroundColor3 = Color3.fromRGB(40, 40, 60)
+nextCardFrame.Parent = hudFrame
+
+local nextCorner2 = Instance.new("UICorner")
+nextCorner2.CornerRadius = UDim.new(0, 6)
+nextCorner2.Parent = nextCardFrame
+
+local nextLabel = Instance.new("TextLabel")
+nextLabel.Name = "NextLabel"
+nextLabel.Size = UDim2.new(1, 0, 0.3, 0)
+nextLabel.BackgroundTransparency = 1
+nextLabel.Text = "NEXT"
+nextLabel.TextColor3 = Color3.fromRGB(150, 150, 150)
+nextLabel.TextScaled = true
+nextLabel.Font = Enum.Font.GothamBold
+nextLabel.Parent = nextCardFrame
+
+local nextCardName = Instance.new("TextLabel")
+nextCardName.Name = "CardName"
+nextCardName.Size = UDim2.new(1, 0, 0.7, 0)
+nextCardName.Position = UDim2.new(0, 0, 0.3, 0)
+nextCardName.BackgroundTransparency = 1
+nextCardName.Text = "?"
+nextCardName.TextColor3 = Color3.new(1, 1, 1)
+nextCardName.TextScaled = true
+nextCardName.Font = Enum.Font.GothamBold
+nextCardName.Parent = nextCardFrame
+
+-- Deploy preview (shown when card is selected)
+local deployPreview = Instance.new("Part")
+deployPreview.Name = "DeployPreview"
+deployPreview.Size = Vector3.new(5, 0.2, 5)
+deployPreview.Color = Color3.fromRGB(0, 255, 0)
+deployPreview.Material = Enum.Material.Neon
+deployPreview.Transparency = 0.5
+deployPreview.Anchored = true
+deployPreview.CanCollide = false
+deployPreview.Parent = nil -- hidden initially
+
+-- ===================== UI FUNCTIONS =====================
+
+local function createCardButton(troopId, index)
+	local data = TroopData[troopId]
+	if not data then return end
+
+	local btn = Instance.new("TextButton")
+	btn.Name = "Card_" .. index
+	btn.Size = UDim2.new(0, 100, 1, 0)
+	btn.BackgroundColor3 = data.color:Lerp(Color3.new(0, 0, 0), 0.3)
+	btn.Text = ""
+	btn.AutoButtonColor = true
+	btn.Parent = cardFrame
+
+	local btnCorner = Instance.new("UICorner")
+	btnCorner.CornerRadius = UDim.new(0, 8)
+	btnCorner.Parent = btn
+
+	local nameL = Instance.new("TextLabel")
+	nameL.Size = UDim2.new(1, -4, 0.45, 0)
+	nameL.Position = UDim2.new(0, 2, 0.05, 0)
+	nameL.BackgroundTransparency = 1
+	nameL.Text = data.name
+	nameL.TextColor3 = Color3.new(1, 1, 1)
+	nameL.TextScaled = true
+	nameL.Font = Enum.Font.GothamBold
+	nameL.TextWrapped = true
+	nameL.Parent = btn
+
+	local costL = Instance.new("TextLabel")
+	costL.Name = "Cost"
+	costL.Size = UDim2.new(0.35, 0, 0.3, 0)
+	costL.Position = UDim2.new(0.325, 0, 0.55, 0)
+	costL.BackgroundColor3 = Color3.fromRGB(180, 50, 220)
+	costL.Text = tostring(data.cost)
+	costL.TextColor3 = Color3.new(1, 1, 1)
+	costL.TextScaled = true
+	costL.Font = Enum.Font.GothamBold
+	costL.Parent = btn
+
+	local costCornerBtn = Instance.new("UICorner")
+	costCornerBtn.CornerRadius = UDim.new(0.5, 0)
+	costCornerBtn.Parent = costL
+
+	-- Selection highlight
+	local highlight = Instance.new("UIStroke")
+	highlight.Name = "SelectHighlight"
+	highlight.Color = Color3.fromRGB(255, 255, 0)
+	highlight.Thickness = 3
+	highlight.Transparency = 1
+	highlight.Parent = btn
+
+	btn.MouseButton1Click:Connect(function()
+		if gameState.selectedIndex == index then
+			gameState.selectedCard = nil
+			gameState.selectedIndex = nil
+			highlight.Transparency = 1
+			deployPreview.Parent = nil
+		else
+			for _, child in ipairs(cardFrame:GetChildren()) do
+				if child:IsA("TextButton") then
+					local hl = child:FindFirstChild("SelectHighlight")
+					if hl then hl.Transparency = 1 end
+				end
+			end
+
+			if gameState.elixir >= data.cost then
+				gameState.selectedCard = troopId
+				gameState.selectedIndex = index
+				highlight.Transparency = 0
+				deployPreview.Color = gameState.playerNum == 1 and Color3.fromRGB(80, 150, 255) or Color3.fromRGB(255, 80, 80)
+				deployPreview.Parent = workspace
+			end
+		end
+	end)
+
+	return btn
+end
+
+local function updateHand()
+	for _, child in ipairs(cardFrame:GetChildren()) do
+		if child:IsA("TextButton") then
+			child:Destroy()
+		end
+	end
+
+	gameState.selectedCard = nil
+	gameState.selectedIndex = nil
+	deployPreview.Parent = nil
+
+	for i, troopId in ipairs(gameState.hand) do
+		createCardButton(troopId, i)
+	end
+
+	if gameState.nextCard then
+		local data = TroopData[gameState.nextCard]
+		if data then
+			nextCardName.Text = data.name
+			nextCardFrame.BackgroundColor3 = data.color:Lerp(Color3.new(0, 0, 0), 0.5)
+		end
+	end
+end
+
+local function showMenu()
+	menuFrame.Visible = true
+	hudFrame.Visible = false
+	gameState.inMatch = false
+	deployPreview.Parent = nil
+end
+
+local function showHUD()
+	menuFrame.Visible = false
+	hudFrame.Visible = true
+	gameState.inMatch = true
+end
+
+-- ===================== CAMERA SETUP =====================
+
+local function setupCamera()
+	camera.CameraType = Enum.CameraType.Scriptable
+
+	local zOffset = gameState.playerNum == 1 and -30 or 30
+	local lookDir = gameState.playerNum == 1 and 1 or -1
+
+	camera.CFrame = CFrame.new(
+		Vector3.new(0, 80, zOffset - lookDir * 40),
+		Vector3.new(0, 0, zOffset + lookDir * 20)
+	)
+end
+
+local function resetCamera()
+	camera.CameraType = Enum.CameraType.Custom
+end
+
+-- ===================== INPUT HANDLING =====================
+
+local function getWorldPosition()
+	local mousePos = UserInputService:GetMouseLocation()
+	local ray = camera:ViewportPointToRay(mousePos.X, mousePos.Y)
+	local result = workspace:Raycast(ray.Origin, ray.Direction * 500)
+
+	if result then
+		return Vector3.new(result.Position.X, 0, result.Position.Z)
+	end
+
+	if ray.Direction.Y ~= 0 then
+		local t = -ray.Origin.Y / ray.Direction.Y
+		if t > 0 then
+			local point = ray.Origin + ray.Direction * t
+			return Vector3.new(point.X, 0, point.Z)
+		end
+	end
+
+	return nil
+end
+
+-- Deploy preview follows mouse
+RunService.RenderStepped:Connect(function()
+	if gameState.selectedCard and deployPreview.Parent then
+		local worldPos = getWorldPosition()
+		if worldPos then
+			deployPreview.Position = worldPos + Vector3.new(0, 0.5, 0)
+
+			local zone
+			if gameState.playerNum == 1 then
+				zone = { min = Vector3.new(-40, 0, -80), max = Vector3.new(40, 0, -4) }
+			else
+				zone = { min = Vector3.new(-40, 0, 4), max = Vector3.new(40, 0, 80) }
+			end
+
+			local valid = worldPos.X >= zone.min.X and worldPos.X <= zone.max.X
+				and worldPos.Z >= zone.min.Z and worldPos.Z <= zone.max.Z
+
+			deployPreview.Color = valid
+				and (gameState.playerNum == 1 and Color3.fromRGB(80, 150, 255) or Color3.fromRGB(255, 80, 80))
+				or Color3.fromRGB(255, 0, 0)
+			deployPreview.Transparency = valid and 0.4 or 0.7
+		end
+	end
+end)
+
+-- Click to deploy
+mouse.Button1Down:Connect(function()
+	if not gameState.inMatch then return end
+	if not gameState.selectedCard then return end
+
+	local worldPos = getWorldPosition()
+	if not worldPos then return end
+
+	local deployRemote = getRemote("DeployTroop")
+	if deployRemote then
+		deployRemote:FireServer(gameState.selectedCard, worldPos)
+	end
+
+	gameState.selectedCard = nil
+	gameState.selectedIndex = nil
+	deployPreview.Parent = nil
+
+	for _, child in ipairs(cardFrame:GetChildren()) do
+		if child:IsA("TextButton") then
+			local hl = child:FindFirstChild("SelectHighlight")
+			if hl then hl.Transparency = 1 end
+		end
+	end
+end)
+
+mouse.Button2Down:Connect(function()
+	gameState.selectedCard = nil
+	gameState.selectedIndex = nil
+	deployPreview.Parent = nil
+end)
+
+UserInputService.InputBegan:Connect(function(input, gameProcessed)
+	if gameProcessed then return end
+
+	if input.KeyCode == Enum.KeyCode.Escape then
+		gameState.selectedCard = nil
+		gameState.selectedIndex = nil
+		deployPreview.Parent = nil
+	end
+
+	if gameState.inMatch then
+		local keyMap = {
+			[Enum.KeyCode.One] = 1,
+			[Enum.KeyCode.Two] = 2,
+			[Enum.KeyCode.Three] = 3,
+			[Enum.KeyCode.Four] = 4,
+		}
+		local cardIndex = keyMap[input.KeyCode]
+		if cardIndex and gameState.hand[cardIndex] then
+			local troopId = gameState.hand[cardIndex]
+			local data = TroopData[troopId]
+			if data and gameState.elixir >= data.cost then
+				for _, child in ipairs(cardFrame:GetChildren()) do
+					if child:IsA("TextButton") then
+						local hl = child:FindFirstChild("SelectHighlight")
+						if hl then hl.Transparency = 1 end
+					end
+				end
+
+				gameState.selectedCard = troopId
+				gameState.selectedIndex = cardIndex
+
+				local btn = cardFrame:FindFirstChild("Card_" .. cardIndex)
+				if btn then
+					local hl = btn:FindFirstChild("SelectHighlight")
+					if hl then hl.Transparency = 0 end
+				end
+
+				deployPreview.Color = gameState.playerNum == 1 and Color3.fromRGB(80, 150, 255) or Color3.fromRGB(255, 80, 80)
+				deployPreview.Parent = workspace
+			end
+		end
+	end
+end)
+
+-- ===================== REMOTE EVENT HANDLERS =====================
+
+-- Only set up handlers if remotes exist
+if remotesFolder then
+	-- Play button
+	playButton.MouseButton1Click:Connect(function()
+		statusLabel.Text = "Searching for opponent..."
+		statusLabel.TextColor3 = Color3.fromRGB(255, 255, 100)
+		playButton.Text = "SEARCHING..."
+		playButton.BackgroundColor3 = Color3.fromRGB(200, 200, 50)
+
+		local requestRemote = getRemote("RequestMatch")
+		if requestRemote then
+			requestRemote:FireServer()
+		else
+			statusLabel.Text = "ERROR: Could not connect to server"
+			statusLabel.TextColor3 = Color3.fromRGB(255, 50, 50)
+		end
+	end)
+
+	-- Match found
+	local matchRemote = getRemote("MatchFound")
+	if matchRemote then
+		matchRemote.OnClientEvent:Connect(function(data)
+			gameState.playerNum = data.playerNum
+			gameState.hand = data.deck
+			gameState.nextCard = data.nextCard
+			gameState.elixir = 5
+			gameState.crowns = {0, 0}
+
+			showHUD()
+			setupCamera()
+			updateHand()
+
+			playButton.Text = "FIND MATCH"
+			playButton.BackgroundColor3 = Color3.fromRGB(50, 200, 50)
+			statusLabel.Text = ""
+		end)
+	end
+
+	-- Elixir update
+	local elixirRemote = getRemote("ElixirUpdate")
+	if elixirRemote then
+		elixirRemote.OnClientEvent:Connect(function(amount)
+			gameState.elixir = amount
+			elixirFill.Size = UDim2.new(amount / TroopData.MAX_ELIXIR, 0, 1, 0)
+			elixirText.Text = math.floor(amount) .. " / " .. TroopData.MAX_ELIXIR
+
+			for _, child in ipairs(cardFrame:GetChildren()) do
+				if child:IsA("TextButton") then
+					local costLabel = child:FindFirstChild("Cost")
+					if costLabel then
+						local cost = tonumber(costLabel.Text) or 0
+						child.BackgroundTransparency = cost > amount and 0.6 or 0
+					end
+				end
+			end
+		end)
+	end
+
+	-- Hand update
+	local handRemote = getRemote("HandUpdate")
+	if handRemote then
+		handRemote.OnClientEvent:Connect(function(hand, nextCard)
+			gameState.hand = hand
+			gameState.nextCard = nextCard
+			updateHand()
+		end)
+	end
+
+	-- Timer update
+	local timerRemote = getRemote("TimerUpdate")
+	if timerRemote then
+		timerRemote.OnClientEvent:Connect(function(remaining, overtime)
+			gameState.timeRemaining = remaining
+			gameState.overtime = overtime
+
+			local minutes = math.floor(remaining / 60)
+			local seconds = remaining % 60
+			timerLabel.Text = string.format("%d:%02d", minutes, seconds)
+
+			if overtime then
+				timerLabel.TextColor3 = Color3.fromRGB(255, 100, 100)
+				timerLabel.Text = "OT " .. timerLabel.Text
+			else
+				timerLabel.TextColor3 = Color3.new(1, 1, 1)
+			end
+		end)
+	end
+
+	-- Tower destroyed
+	local towerDestroyedRemote = getRemote("TowerDestroyed")
+	if towerDestroyedRemote then
+		towerDestroyedRemote.OnClientEvent:Connect(function(data)
+			gameState.crowns = data.crowns
+			p1Crowns.Text = "[BLUE] " .. data.crowns[1]
+			p2Crowns.Text = data.crowns[2] .. " [RED]"
+		end)
+	end
+
+	-- Game over
+	local gameOverRemote = getRemote("GameOver")
+	if gameOverRemote then
+		gameOverRemote.OnClientEvent:Connect(function(data)
+			gameState.inMatch = false
+			deployPreview.Parent = nil
+
+			local resultFrame = Instance.new("Frame")
+			resultFrame.Size = UDim2.new(0.5, 0, 0.3, 0)
+			resultFrame.Position = UDim2.new(0.25, 0, 0.35, 0)
+			resultFrame.BackgroundColor3 = Color3.fromRGB(20, 20, 40)
+			resultFrame.Parent = hudFrame
+
+			local resultCorner = Instance.new("UICorner")
+			resultCorner.CornerRadius = UDim.new(0, 12)
+			resultCorner.Parent = resultFrame
+
+			local isWinner
+			if data.winner == 0 then
+				isWinner = nil
+			elseif data.isPlayer1 then
+				isWinner = data.winner == 1
+			else
+				isWinner = data.winner == 2
+			end
+
+			local resultText = Instance.new("TextLabel")
+			resultText.Size = UDim2.new(0.9, 0, 0.4, 0)
+			resultText.Position = UDim2.new(0.05, 0, 0.1, 0)
+			resultText.BackgroundTransparency = 1
+			resultText.TextScaled = true
+			resultText.Font = Enum.Font.GothamBlack
+			resultText.Parent = resultFrame
+
+			if isWinner == nil then
+				resultText.Text = "DRAW!"
+				resultText.TextColor3 = Color3.fromRGB(255, 255, 100)
+			elseif isWinner then
+				resultText.Text = "VICTORY!"
+				resultText.TextColor3 = Color3.fromRGB(50, 255, 50)
+			else
+				resultText.Text = "DEFEAT!"
+				resultText.TextColor3 = Color3.fromRGB(255, 50, 50)
+			end
+
+			local crownText = Instance.new("TextLabel")
+			crownText.Size = UDim2.new(0.9, 0, 0.25, 0)
+			crownText.Position = UDim2.new(0.05, 0, 0.5, 0)
+			crownText.BackgroundTransparency = 1
+			crownText.Text = "Crowns: " .. data.crowns[1] .. " - " .. data.crowns[2]
+			crownText.TextColor3 = Color3.new(1, 1, 1)
+			crownText.TextScaled = true
+			crownText.Font = Enum.Font.Gotham
+			crownText.Parent = resultFrame
+
+			local backBtn = Instance.new("TextButton")
+			backBtn.Size = UDim2.new(0.4, 0, 0.2, 0)
+			backBtn.Position = UDim2.new(0.3, 0, 0.78, 0)
+			backBtn.BackgroundColor3 = Color3.fromRGB(50, 200, 50)
+			backBtn.Text = "BACK TO MENU"
+			backBtn.TextColor3 = Color3.new(1, 1, 1)
+			backBtn.TextScaled = true
+			backBtn.Font = Enum.Font.GothamBold
+			backBtn.Parent = resultFrame
+
+			local backCorner = Instance.new("UICorner")
+			backCorner.CornerRadius = UDim.new(0, 8)
+			backCorner.Parent = backBtn
+
+			backBtn.MouseButton1Click:Connect(function()
+				resultFrame:Destroy()
+				showMenu()
+				resetCamera()
+			end)
+		end)
+	end
+else
+	-- No remotes - show error and still let button give feedback
+	playButton.MouseButton1Click:Connect(function()
+		statusLabel.Text = "ERROR: Server not loaded. Stop and restart the test."
+		statusLabel.TextColor3 = Color3.fromRGB(255, 50, 50)
+	end)
+end
+
+-- Start on menu
+showMenu()
+print("[BrainRot Royale] Client loaded!")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{718993E5-786A-4848-8E2F-6FC27BC27430}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Main</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b1</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Folder" referent="12">
+				<Properties>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">UI</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b2</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="StarterCharacterScripts" referent="RBX6359B7A579F248C988E56C1CDA6ABBE3">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterCharacterScripts</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003b5</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="StarterPack" referent="RBX968036C4B0944DF6A442E944EFDA9972">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPack</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000358</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterGui" referent="RBX2D12A77AF4AE40DAAA15897AF7684BA7">
+		<Properties>
+			<bool name="ResetPlayerGuiOnSpawn">true</bool>
+			<token name="RtlTextSupport">0</token>
+			<token name="ScreenOrientation">2</token>
+			<bool name="ShowDevelopmentGui">true</bool>
+			<Ref name="StudioDefaultStyleSheet">null</Ref>
+			<Ref name="StudioInsertWidgetLayerCollectorAutoLinkStyleSheet">null</Ref>
+			<token name="VirtualCursorMode">0</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterGui</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000359</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LocalizationService" referent="RBX320FDC4C5C0E498384A4F421628D0C1F">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LocalizationService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000035b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TeleportService" referent="RBX06F3A0395D894A3F9494CE57464A423A">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Teleport Service</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000035f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CollectionService" referent="RBXF5D1C638315C4A84BF426D128F772D7A">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CollectionService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000361</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PhysicsService" referent="RBX9A7ECF2CDFAE4DD4942023FCF6F209B9">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PhysicsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000362</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="InsertService" referent="RBX768627815F504B5FBD8143C349AD7406">
+		<Properties>
+			<bool name="AllowClientInsertModels">false</bool>
+			<bool name="AllowInsertFreeModels">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">InsertService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000365</UniqueId>
+		</Properties>
+		<Item class="StringValue" referent="RBX58F8475B368746C49EA5002DCE0E3E19">
+			<Properties>
+				<string name="Value">{DF21C104-2DD4-434C-B469-FBC941127A0B}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">InsertionHash</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000007f1</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="GamePassService" referent="RBX717B9603A580422796F7E72D769AFD25">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GamePassService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000366</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Debris" referent="RBX0A1F06E0FAA649B9B33B9CDF57EADF71">
+		<Properties>
+			<int name="MaxItems">1000</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Debris</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000367</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CookiesService" referent="RBXDD81311A906E4B6994DF01344F769BAC">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CookiesService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000368</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Selection" referent="RBX25C6087C1DC24F568F10541AC89E733E">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Selection</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000369</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VRService" referent="RBX184B643C983B4751B9B8DBB566213B7D">
+		<Properties>
+			<token name="AutomaticScaling">0</token>
+			<bool name="AvatarGestures">false</bool>
+			<token name="ControllerModels">1</token>
+			<bool name="FadeOutViewOnCollision">true</bool>
+			<token name="LaserPointer">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VRService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000036d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ContextActionService" referent="RBX4CAF09D19C7F4697A80C0ACACDA16245">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ContextActionService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000036e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ScriptService" referent="RBXE939E385EDA8475FA56BF775B427E9DC">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ScriptService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000036f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AssetService" referent="RBX2639D34AED5D4307975375EBA3ACB0AA">
+		<Properties>
+			<bool name="AllowInsertFreeAssets">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AssetService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000370</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TouchInputService" referent="RBX8623F766952A434DA8E98A8252203C1B">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TouchInputService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000372</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AvatarSettings" referent="RBX7586AD18BF2E42F8AEEF7B920FE48A86">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AvatarSettings</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000378</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LuaWebService" referent="RBXC6DDAC5691B8441F8619FFC2427BFA3B">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LuaWebService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000380</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ProcessInstancePhysicsService" referent="RBX9E27A5F633E4423CBF3C1470EB598A4E">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ProcessInstancePhysicsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000381</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedStorage" referent="1">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedStorage</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000382</UniqueId>
+		</Properties>
+		<Item class="ModuleScript" referent="2">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- Shared module to create and access remote events/functions
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Remotes = {}
+
+local remoteNames = {
+	-- Client -> Server
+	"DeployTroop",     -- Player wants to place a troop
+	"RequestMatch",    -- Player wants to find a match
+	"CancelMatch",     -- Player cancels matchmaking
+
+	-- Server -> Client
+	"MatchFound",      -- Notify players match is starting
+	"GameStateUpdate", -- Sync game state (elixir, towers, etc.)
+	"TroopSpawned",    -- A troop was spawned on the field
+	"TroopDied",       -- A troop was destroyed
+	"TowerDamaged",    -- A tower took damage
+	"TowerDestroyed",  -- A tower was destroyed
+	"GameOver",        -- Match ended
+	"ElixirUpdate",    -- Update elixir count
+	"HandUpdate",      -- Update card hand
+	"TimerUpdate",     -- Update match timer
+}
+
+function Remotes:Init()
+	local folder = ReplicatedStorage:FindFirstChild("Remotes")
+	if not folder then
+		folder = Instance.new("Folder")
+		folder.Name = "Remotes"
+		folder.Parent = ReplicatedStorage
+	end
+
+	for _, name in ipairs(remoteNames) do
+		if not folder:FindFirstChild(name) then
+			local remote = Instance.new("RemoteEvent")
+			remote.Name = name
+			remote.Parent = folder
+		end
+	end
+end
+
+function Remotes:Get(name: string): RemoteEvent
+	local folder = ReplicatedStorage:WaitForChild("Remotes", 10)
+	if folder then
+		return folder:WaitForChild(name, 10)
+	end
+	warn("[Remotes] Could not find Remotes folder")
+	return nil
+end
+
+return Remotes
+]]></ProtectedString>
+				<string name="ScriptGuid">{26F14768-DFE8-4493-9B35-23F79FBB6C9E}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">RemoteEvents</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003a3</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="3">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- BrainRot Royale: Troop definitions
+-- Each troop has balanced stats for fair gameplay
+
+local TroopData = {
+	-- COMMON TROOPS (low cost, basic units)
+	SkibidiToilet = {
+		name = "Skibidi Toilet",
+		cost = 3,
+		hp = 400,
+		damage = 60,
+		attackSpeed = 1.0, -- attacks per second
+		moveSpeed = 16,
+		range = 4, -- studs
+		attackType = "melee",
+		targetType = "ground",
+		description = "A toilet with legs. Charges at enemies with surprising speed.",
+		color = Color3.fromRGB(200, 200, 220),
+		size = Vector3.new(3, 4, 3),
+	},
+
+	BabyGronk = {
+		name = "Baby Gronk",
+		cost = 2,
+		hp = 250,
+		damage = 45,
+		attackSpeed = 1.2,
+		moveSpeed = 20,
+		range = 3,
+		attackType = "melee",
+		targetType = "ground",
+		description = "Small but fast. Rushes the enemy towers.",
+		color = Color3.fromRGB(255, 180, 100),
+		size = Vector3.new(2, 3, 2),
+	},
+
+	Grimace = {
+		name = "Grimace Shake",
+		cost = 4,
+		hp = 800,
+		damage = 40,
+		attackSpeed = 0.7,
+		moveSpeed = 10,
+		range = 4,
+		attackType = "melee",
+		targetType = "ground",
+		description = "Thicc purple tank. Absorbs damage for the team.",
+		color = Color3.fromRGB(120, 40, 180),
+		size = Vector3.new(4, 5, 4),
+	},
+
+	-- RARE TROOPS (medium cost, specialized)
+	SigmaRizzler = {
+		name = "Sigma Rizzler",
+		cost = 5,
+		hp = 500,
+		damage = 90,
+		attackSpeed = 0.8,
+		moveSpeed = 14,
+		range = 20,
+		attackType = "ranged",
+		targetType = "ground",
+		description = "Hits hard from a distance with pure sigma energy.",
+		color = Color3.fromRGB(30, 30, 30),
+		size = Vector3.new(3, 5, 3),
+	},
+
+	QuandaleDingle = {
+		name = "Quandale Dingle",
+		cost = 4,
+		hp = 550,
+		damage = 75,
+		attackSpeed = 1.0,
+		moveSpeed = 16,
+		range = 5,
+		attackType = "melee",
+		targetType = "ground",
+		description = "A menace. Deals solid damage with each bonk.",
+		color = Color3.fromRGB(139, 90, 43),
+		size = Vector3.new(3, 5, 3),
+	},
+
+	FanumTax = {
+		name = "Fanum Tax",
+		cost = 3,
+		hp = 350,
+		damage = 30,
+		attackSpeed = 1.5,
+		moveSpeed = 18,
+		range = 3,
+		attackType = "melee",
+		targetType = "ground",
+		description = "Steals HP from enemies on hit. Each hit heals for 50% of damage dealt.",
+		color = Color3.fromRGB(200, 50, 50),
+		size = Vector3.new(3, 4, 3),
+		special = "lifesteal",
+		lifestealPercent = 0.5,
+	},
+
+	-- EPIC TROOPS (high cost, powerful)
+	OhioFinalBoss = {
+		name = "Ohio Final Boss",
+		cost = 7,
+		hp = 1200,
+		damage = 120,
+		attackSpeed = 0.6,
+		moveSpeed = 8,
+		range = 6,
+		attackType = "melee",
+		targetType = "ground",
+		description = "Only in Ohio. Massive HP and devastating area damage.",
+		color = Color3.fromRGB(255, 0, 0),
+		size = Vector3.new(5, 7, 5),
+		special = "splash",
+		splashRadius = 8,
+	},
+
+	KaiCenat = {
+		name = "Kai Cenat",
+		cost = 6,
+		hp = 600,
+		damage = 50,
+		attackSpeed = 1.0,
+		moveSpeed = 14,
+		range = 15,
+		attackType = "ranged",
+		targetType = "ground",
+		description = "Hype man. Boosts nearby allies' attack speed by 30%.",
+		color = Color3.fromRGB(255, 215, 0),
+		size = Vector3.new(3, 5, 3),
+		special = "buff",
+		buffRadius = 12,
+		buffAmount = 0.3,
+	},
+
+	IShowSpeed = {
+		name = "IShowSpeed",
+		cost = 5,
+		hp = 450,
+		damage = 150,
+		attackSpeed = 0.5,
+		moveSpeed = 24,
+		range = 4,
+		attackType = "melee",
+		targetType = "ground",
+		description = "SUIII! Extremely fast with burst damage. Glass cannon.",
+		color = Color3.fromRGB(255, 50, 50),
+		size = Vector3.new(3, 5, 3),
+	},
+
+	-- LEGENDARY TROOPS
+	SkibidiCameraman = {
+		name = "Skibidi Cameraman",
+		cost = 8,
+		hp = 1000,
+		damage = 100,
+		attackSpeed = 0.8,
+		moveSpeed = 12,
+		range = 25,
+		attackType = "ranged",
+		targetType = "ground",
+		description = "Elite ranged unit. Long range devastation.",
+		color = Color3.fromRGB(50, 50, 200),
+		size = Vector3.new(4, 6, 4),
+	},
+
+	LivvyDunne = {
+		name = "Livvy Dunne",
+		cost = 4,
+		hp = 300,
+		damage = 20,
+		attackSpeed = 2.0,
+		moveSpeed = 22,
+		range = 3,
+		attackType = "melee",
+		targetType = "ground",
+		description = "Lightning fast attacks. Swarms enemies with rapid hits.",
+		color = Color3.fromRGB(255, 150, 200),
+		size = Vector3.new(2, 4, 2),
+		special = "spawn",
+		spawnCount = 3, -- deploys 3 at once
+	},
+
+	DukeDennis = {
+		name = "Duke Dennis",
+		cost = 6,
+		hp = 700,
+		damage = 85,
+		attackSpeed = 0.9,
+		moveSpeed = 14,
+		range = 18,
+		attackType = "ranged",
+		targetType = "ground",
+		description = "Consistent ranged DPS. Green beam energy.",
+		color = Color3.fromRGB(0, 200, 0),
+		size = Vector3.new(3, 5, 3),
+	},
+}
+
+-- Deck configuration: each player picks 8 cards
+TroopData.DEFAULT_DECK = {
+	"SkibidiToilet",
+	"BabyGronk",
+	"Grimace",
+	"SigmaRizzler",
+	"FanumTax",
+	"OhioFinalBoss",
+	"IShowSpeed",
+	"KaiCenat",
+}
+
+-- Tower stats
+TroopData.TOWER = {
+	Princess = {
+		hp = 2000,
+		damage = 60,
+		attackSpeed = 0.8,
+		range = 25,
+	},
+	King = {
+		hp = 3200,
+		damage = 80,
+		attackSpeed = 0.7,
+		range = 30,
+	},
+}
+
+-- Game constants
+TroopData.MAX_ELIXIR = 10
+TroopData.ELIXIR_RATE = 1.0 -- elixir per second (base rate)
+TroopData.ELIXIR_RATE_OVERTIME = 2.0 -- double elixir in overtime
+TroopData.MATCH_DURATION = 180 -- 3 minutes
+TroopData.OVERTIME_DURATION = 60 -- 1 minute overtime
+
+return TroopData
+]]></ProtectedString>
+				<string name="ScriptGuid">{172D0675-B85A-4E67-926D-2F3ACA1B7550}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">TroopData</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003a6</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="ServerScriptService" referent="4">
+		<Properties>
+			<bool name="LoadStringEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerScriptService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000383</UniqueId>
+		</Properties>
+		<Item class="ModuleScript" referent="5">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- GameManager: Core server-side game loop
+-- Handles matches, troops, towers, combat, elixir, win conditions
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local TroopData = require(ReplicatedStorage:WaitForChild("TroopData"))
+local Remotes = require(ReplicatedStorage:WaitForChild("RemoteEvents"))
+
+local GameManager = {}
+GameManager.__index = GameManager
+
+-- Active matches: matchId -> matchData
+local activeMatches = {}
+local playerToMatch = {} -- player -> matchId
+
+function GameManager.new(matchId, player1, player2)
+	local self = setmetatable({}, GameManager)
+
+	self.matchId = matchId
+	self.players = { player1, player2 }
+	self.startTime = tick()
+	self.overtime = false
+	self.ended = false
+
+	-- Elixir per player
+	self.elixir = { [1] = 5, [2] = 5 }
+
+	-- Decks and hands
+	self.decks = {
+		[1] = table.clone(TroopData.DEFAULT_DECK),
+		[2] = table.clone(TroopData.DEFAULT_DECK),
+	}
+	self.hands = { [1] = {}, [2] = {} }
+	self.nextCard = { [1] = nil, [2] = nil }
+
+	-- Active troops on the field
+	self.troops = {} -- list of troop objects
+
+	-- Tower state
+	self.towers = {
+		[1] = {
+			Princess1 = { hp = TroopData.TOWER.Princess.hp, alive = true },
+			Princess2 = { hp = TroopData.TOWER.Princess.hp, alive = true },
+			King = { hp = TroopData.TOWER.King.hp, alive = true },
+		},
+		[2] = {
+			Princess1 = { hp = TroopData.TOWER.Princess.hp, alive = true },
+			Princess2 = { hp = TroopData.TOWER.Princess.hp, alive = true },
+			King = { hp = TroopData.TOWER.King.hp, alive = true },
+		},
+	}
+
+	-- Crowns (tower kills)
+	self.crowns = { [1] = 0, [2] = 0 }
+
+	-- Initialize hands (draw 4 cards each)
+	for pNum = 1, 2 do
+		self:ShuffleDeck(pNum)
+		for i = 1, 4 do
+			table.insert(self.hands[pNum], table.remove(self.decks[pNum], 1))
+		end
+		self.nextCard[pNum] = table.remove(self.decks[pNum], 1)
+	end
+
+	activeMatches[matchId] = self
+	playerToMatch[player1] = matchId
+	playerToMatch[player2] = matchId
+
+	return self
+end
+
+function GameManager:ShuffleDeck(playerNum)
+	local deck = self.decks[playerNum]
+	for i = #deck, 2, -1 do
+		local j = math.random(1, i)
+		deck[i], deck[j] = deck[j], deck[i]
+	end
+end
+
+function GameManager:GetPlayerNum(player)
+	if player == self.players[1] then return 1 end
+	if player == self.players[2] then return 2 end
+	return nil
+end
+
+function GameManager:GetOpponent(playerNum)
+	return playerNum == 1 and 2 or 1
+end
+
+function GameManager:GetElixirRate()
+	if self.overtime then
+		return TroopData.ELIXIR_RATE_OVERTIME
+	end
+	return TroopData.ELIXIR_RATE
+end
+
+function GameManager:UpdateElixir(dt)
+	local rate = self:GetElixirRate()
+	for pNum = 1, 2 do
+		self.elixir[pNum] = math.min(TroopData.MAX_ELIXIR, self.elixir[pNum] + rate * dt)
+
+		-- Send update to player
+		local player = self.players[pNum]
+		if player and player.Parent then
+			local remote = Remotes:Get("ElixirUpdate")
+			if remote then
+				remote:FireClient(player, math.floor(self.elixir[pNum] * 10) / 10)
+			end
+		end
+	end
+end
+
+function GameManager:DeployTroop(player, troopName, position)
+	local playerNum = self:GetPlayerNum(player)
+	if not playerNum then return false, "Not in this match" end
+
+	local data = TroopData[troopName]
+	if not data then return false, "Invalid troop" end
+
+	-- Check if troop is in hand
+	local handIndex = nil
+	for i, card in ipairs(self.hands[playerNum]) do
+		if card == troopName then
+			handIndex = i
+			break
+		end
+	end
+	if not handIndex then return false, "Card not in hand" end
+
+	-- Check elixir
+	if self.elixir[playerNum] < data.cost then
+		return false, "Not enough elixir"
+	end
+
+	-- Validate position is in deploy zone
+	local MapGenerator = require(script.Parent:WaitForChild("MapGenerator"))
+	local zone = MapGenerator:GetDeployZone(playerNum)
+	if position.X < zone.min.X or position.X > zone.max.X or position.Z < zone.min.Z or position.Z > zone.max.Z then
+		return false, "Invalid deploy position"
+	end
+
+	-- Spend elixir
+	self.elixir[playerNum] = self.elixir[playerNum] - data.cost
+
+	-- Remove from hand, add next card
+	table.remove(self.hands[playerNum], handIndex)
+	if self.nextCard[playerNum] then
+		table.insert(self.hands[playerNum], self.nextCard[playerNum])
+	end
+
+	-- Draw next card (cycle deck)
+	if #self.decks[playerNum] == 0 then
+		self.decks[playerNum] = table.clone(TroopData.DEFAULT_DECK)
+		self:ShuffleDeck(playerNum)
+	end
+	self.nextCard[playerNum] = table.remove(self.decks[playerNum], 1)
+
+	-- Spawn the troop(s)
+	local spawnCount = (data.special == "spawn" and data.spawnCount) or 1
+	for i = 1, spawnCount do
+		local offset = Vector3.new((i - 1) * 3 - (spawnCount - 1) * 1.5, 0, 0)
+		local spawnPos = position + offset
+
+		local troop = self:CreateTroopInstance(troopName, data, spawnPos, playerNum)
+		table.insert(self.troops, troop)
+
+		-- Notify all players
+		for _, p in ipairs(self.players) do
+			if p and p.Parent then
+				local remote = Remotes:Get("TroopSpawned")
+				if remote then
+					remote:FireClient(p, {
+						id = troop.id,
+						name = troopName,
+						position = spawnPos,
+						playerNum = playerNum,
+						hp = data.hp,
+						maxHp = data.hp,
+					})
+				end
+			end
+		end
+	end
+
+	-- Send updated hand
+	local handRemote = Remotes:Get("HandUpdate")
+	if handRemote then
+		handRemote:FireClient(player, self.hands[playerNum], self.nextCard[playerNum])
+	end
+
+	return true
+end
+
+local troopIdCounter = 0
+function GameManager:CreateTroopInstance(troopName, data, position, playerNum)
+	troopIdCounter = troopIdCounter + 1
+
+	-- Create visual model
+	local model = Instance.new("Model")
+	model.Name = troopName .. "_" .. troopIdCounter
+
+	local body = Instance.new("Part")
+	body.Name = "Body"
+	body.Size = data.size
+	body.Position = position + Vector3.new(0, data.size.Y / 2, 0)
+	body.Color = data.color
+	body.Material = Enum.Material.SmoothPlastic
+	body.Anchored = true -- we move via script
+	body.CanCollide = false
+	body.Parent = model
+
+	-- Name billboard
+	local billboard = Instance.new("BillboardGui")
+	billboard.Size = UDim2.new(4, 0, 1.5, 0)
+	billboard.StudsOffset = Vector3.new(0, data.size.Y / 2 + 2, 0)
+	billboard.AlwaysOnTop = true
+	billboard.Parent = body
+
+	local nameLabel = Instance.new("TextLabel")
+	nameLabel.Size = UDim2.new(1, 0, 0.4, 0)
+	nameLabel.BackgroundTransparency = 1
+	nameLabel.TextColor3 = Color3.new(1, 1, 1)
+	nameLabel.TextStrokeTransparency = 0.5
+	nameLabel.TextScaled = true
+	nameLabel.Text = data.name
+	nameLabel.Font = Enum.Font.GothamBold
+	nameLabel.Parent = billboard
+
+	-- HP bar
+	local hpBg = Instance.new("Frame")
+	hpBg.Name = "HPBackground"
+	hpBg.Size = UDim2.new(0.8, 0, 0.2, 0)
+	hpBg.Position = UDim2.new(0.1, 0, 0.5, 0)
+	hpBg.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+	hpBg.Parent = billboard
+
+	local hpFill = Instance.new("Frame")
+	hpFill.Name = "HPFill"
+	hpFill.Size = UDim2.new(1, 0, 1, 0)
+	hpFill.BackgroundColor3 = playerNum == 1 and Color3.fromRGB(80, 150, 255) or Color3.fromRGB(255, 80, 80)
+	hpFill.Parent = hpBg
+
+	-- Player indicator ring at feet
+	local ring = Instance.new("Part")
+	ring.Name = "Ring"
+	ring.Shape = Enum.PartType.Cylinder
+	ring.Size = Vector3.new(0.3, data.size.X + 1, data.size.Z + 1)
+	ring.CFrame = CFrame.new(position + Vector3.new(0, 0.2, 0)) * CFrame.Angles(0, 0, math.rad(90))
+	ring.Color = playerNum == 1 and Color3.fromRGB(50, 100, 255) or Color3.fromRGB(255, 50, 50)
+	ring.Material = Enum.Material.Neon
+	ring.Anchored = true
+	ring.CanCollide = false
+	ring.Parent = model
+
+	model.PrimaryPart = body
+
+	local troopsFolder = workspace:FindFirstChild("Troops")
+	if not troopsFolder then
+		troopsFolder = Instance.new("Folder")
+		troopsFolder.Name = "Troops"
+		troopsFolder.Parent = workspace
+	end
+	model.Parent = troopsFolder
+
+	-- Direction: P1 troops move +Z, P2 troops move -Z
+	local direction = playerNum == 1 and 1 or -1
+
+	return {
+		id = troopIdCounter,
+		name = troopName,
+		data = data,
+		model = model,
+		body = body,
+		ring = ring,
+		playerNum = playerNum,
+		hp = data.hp,
+		maxHp = data.hp,
+		position = position,
+		direction = direction,
+		lastAttackTime = 0,
+		target = nil, -- current target (troop or tower)
+		alive = true,
+	}
+end
+
+function GameManager:UpdateTroops(dt)
+	local now = tick()
+
+	for i = #self.troops, 1, -1 do
+		local troop = self.troops[i]
+		if not troop.alive then continue end
+
+		-- Find nearest target
+		local target, targetPos, targetDist = self:FindTarget(troop)
+
+		if target and targetDist <= troop.data.range then
+			-- In range: attack
+			if now - troop.lastAttackTime >= (1 / troop.data.attackSpeed) then
+				troop.lastAttackTime = now
+				self:AttackTarget(troop, target)
+			end
+		elseif target and targetPos then
+			-- Move toward target
+			local dir = (targetPos - troop.position).Unit
+			local speed = troop.data.moveSpeed
+
+			-- Apply buff from nearby Kai Cenat
+			-- (buff only affects attack speed, not move speed, keep it balanced)
+
+			local newPos = troop.position + dir * speed * dt
+			troop.position = newPos
+
+			-- Update visual position
+			if troop.body and troop.body.Parent then
+				troop.body.Position = newPos + Vector3.new(0, troop.data.size.Y / 2, 0)
+				troop.ring.CFrame = CFrame.new(newPos + Vector3.new(0, 0.2, 0)) * CFrame.Angles(0, 0, math.rad(90))
+			end
+		else
+			-- No target: march forward
+			local newPos = troop.position + Vector3.new(0, 0, troop.direction) * troop.data.moveSpeed * dt
+			troop.position = newPos
+
+			if troop.body and troop.body.Parent then
+				troop.body.Position = newPos + Vector3.new(0, troop.data.size.Y / 2, 0)
+				troop.ring.CFrame = CFrame.new(newPos + Vector3.new(0, 0.2, 0)) * CFrame.Angles(0, 0, math.rad(90))
+			end
+		end
+	end
+
+	-- Clean up dead troops
+	for i = #self.troops, 1, -1 do
+		if not self.troops[i].alive then
+			local troop = self.troops[i]
+			if troop.model and troop.model.Parent then
+				troop.model:Destroy()
+			end
+
+			-- Notify clients
+			for _, p in ipairs(self.players) do
+				if p and p.Parent then
+					local remote = Remotes:Get("TroopDied")
+					if remote then
+						remote:FireClient(p, troop.id)
+					end
+				end
+			end
+
+			table.remove(self.troops, i)
+		end
+	end
+end
+
+function GameManager:FindTarget(troop)
+	local enemyNum = self:GetOpponent(troop.playerNum)
+	local closestDist = math.huge
+	local closestTarget = nil
+	local closestPos = nil
+
+	-- Check enemy troops first
+	for _, other in ipairs(self.troops) do
+		if other.alive and other.playerNum == enemyNum then
+			local dist = (other.position - troop.position).Magnitude
+			if dist < closestDist then
+				closestDist = dist
+				closestTarget = { type = "troop", troop = other }
+				closestPos = other.position
+			end
+		end
+	end
+
+	-- Check enemy towers
+	local towersFolder = workspace:FindFirstChild("Arena") and workspace.Arena:FindFirstChild("Towers")
+	if towersFolder then
+		local towerPrefix = "P" .. enemyNum .. "_"
+		for _, towerModel in ipairs(towersFolder:GetChildren()) do
+			if towerModel.Name:sub(1, #towerPrefix) == towerPrefix then
+				local towerBody = towerModel:FindFirstChild("Body")
+				if towerBody and towerBody:GetAttribute("HP") and towerBody:GetAttribute("HP") > 0 then
+					local towerPos = towerBody.Position
+					local dist = (Vector3.new(towerPos.X, 0, towerPos.Z) - troop.position).Magnitude
+					if dist < closestDist then
+						closestDist = dist
+						closestTarget = { type = "tower", model = towerModel, body = towerBody }
+						closestPos = Vector3.new(towerPos.X, 0, towerPos.Z)
+					end
+				end
+			end
+		end
+	end
+
+	return closestTarget, closestPos, closestDist
+end
+
+function GameManager:AttackTarget(troop, target)
+	local damage = troop.data.damage
+
+	-- Check for Kai Cenat buff (nearby ally buff)
+	for _, other in ipairs(self.troops) do
+		if other.alive and other.playerNum == troop.playerNum and other.data.special == "buff" then
+			local dist = (other.position - troop.position).Magnitude
+			if dist <= other.data.buffRadius then
+				damage = damage * (1 + other.data.buffAmount)
+				break
+			end
+		end
+	end
+
+	if target.type == "troop" then
+		local enemyTroop = target.troop
+
+		-- Splash damage
+		if troop.data.special == "splash" then
+			for _, other in ipairs(self.troops) do
+				if other.alive and other.playerNum ~= troop.playerNum then
+					local dist = (other.position - enemyTroop.position).Magnitude
+					if dist <= troop.data.splashRadius then
+						self:DamageTroop(other, damage)
+					end
+				end
+			end
+		else
+			self:DamageTroop(enemyTroop, damage)
+		end
+
+		-- Lifesteal
+		if troop.data.special == "lifesteal" then
+			local heal = damage * troop.data.lifestealPercent
+			troop.hp = math.min(troop.maxHp, troop.hp + heal)
+			self:UpdateTroopHP(troop)
+		end
+
+	elseif target.type == "tower" then
+		self:DamageTower(target.body, damage, troop.playerNum)
+	end
+end
+
+function GameManager:DamageTroop(troop, damage)
+	troop.hp = troop.hp - damage
+	if troop.hp <= 0 then
+		troop.hp = 0
+		troop.alive = false
+	end
+	self:UpdateTroopHP(troop)
+end
+
+function GameManager:UpdateTroopHP(troop)
+	if troop.body and troop.body.Parent then
+		local billboard = troop.body:FindFirstChild("BillboardGui")
+		if billboard then
+			local bg = billboard:FindFirstChild("HPBackground")
+			if bg then
+				local fill = bg:FindFirstChild("HPFill")
+				if fill then
+					fill.Size = UDim2.new(math.max(0, troop.hp / troop.maxHp), 0, 1, 0)
+				end
+			end
+		end
+	end
+end
+
+function GameManager:DamageTower(towerBody, damage, attackerPlayerNum)
+	local currentHP = towerBody:GetAttribute("HP")
+	if not currentHP or currentHP <= 0 then return end
+
+	currentHP = currentHP - damage
+	local maxHP = towerBody:GetAttribute("MaxHP")
+	local towerType = towerBody:GetAttribute("TowerType")
+	local ownerNum = towerBody:GetAttribute("PlayerNum")
+
+	if currentHP <= 0 then
+		currentHP = 0
+		towerBody:SetAttribute("HP", 0)
+
+		-- Award crown
+		self.crowns[attackerPlayerNum] = self.crowns[attackerPlayerNum] + 1
+
+		-- Notify tower destroyed
+		for _, p in ipairs(self.players) do
+			if p and p.Parent then
+				local remote = Remotes:Get("TowerDestroyed")
+				if remote then
+					remote:FireClient(p, {
+						playerNum = ownerNum,
+						towerType = towerType,
+						destroyedBy = attackerPlayerNum,
+						crowns = self.crowns,
+					})
+				end
+			end
+		end
+
+		-- King tower destroyed = instant win
+		if towerType == "King" then
+			self:EndMatch(attackerPlayerNum)
+		end
+
+		-- 3 crown = instant win
+		if self.crowns[attackerPlayerNum] >= 3 then
+			self:EndMatch(attackerPlayerNum)
+		end
+	else
+		towerBody:SetAttribute("HP", currentHP)
+	end
+
+	-- Update health bar visual
+	local model = towerBody.Parent
+	if model then
+		local billboard = towerBody:FindFirstChild("HealthDisplay")
+		if billboard then
+			local bg = billboard:FindFirstChild("Background")
+			if bg then
+				local fill = bg:FindFirstChild("Fill")
+				if fill then
+					local ratio = math.max(0, currentHP / maxHP)
+					fill.Size = UDim2.new(ratio, 0, 1, 0)
+					-- Color: green -> yellow -> red
+					if ratio > 0.5 then
+						fill.BackgroundColor3 = Color3.fromRGB(0, 255, 0):Lerp(Color3.fromRGB(255, 255, 0), (1 - ratio) * 2)
+					else
+						fill.BackgroundColor3 = Color3.fromRGB(255, 255, 0):Lerp(Color3.fromRGB(255, 0, 0), (0.5 - ratio) * 2)
+					end
+				end
+			end
+		end
+	end
+
+	-- Notify tower damaged
+	for _, p in ipairs(self.players) do
+		if p and p.Parent then
+			local remote = Remotes:Get("TowerDamaged")
+			if remote then
+				remote:FireClient(p, {
+					playerNum = ownerNum,
+					towerType = towerType,
+					hp = currentHP,
+					maxHp = maxHP,
+				})
+			end
+		end
+	end
+end
+
+function GameManager:UpdateTowerAttacks(dt)
+	local now = tick()
+	local towersFolder = workspace:FindFirstChild("Arena") and workspace.Arena:FindFirstChild("Towers")
+	if not towersFolder then return end
+
+	for _, towerModel in ipairs(towersFolder:GetChildren()) do
+		local towerBody = towerModel:FindFirstChild("Body")
+		if not towerBody then continue end
+
+		local hp = towerBody:GetAttribute("HP")
+		if not hp or hp <= 0 then continue end
+
+		local towerPlayerNum = towerBody:GetAttribute("PlayerNum")
+		local damage = towerBody:GetAttribute("Damage")
+		local attackSpeed = towerBody:GetAttribute("AttackSpeed")
+		local range = towerBody:GetAttribute("Range")
+
+		local lastAttack = towerBody:GetAttribute("LastAttack") or 0
+		if now - lastAttack < (1 / attackSpeed) then continue end
+
+		-- Find nearest enemy troop in range
+		local towerPos = Vector3.new(towerBody.Position.X, 0, towerBody.Position.Z)
+		local closestTroop = nil
+		local closestDist = math.huge
+
+		for _, troop in ipairs(self.troops) do
+			if troop.alive and troop.playerNum ~= towerPlayerNum then
+				local dist = (troop.position - towerPos).Magnitude
+				if dist <= range and dist < closestDist then
+					closestDist = dist
+					closestTroop = troop
+				end
+			end
+		end
+
+		if closestTroop then
+			towerBody:SetAttribute("LastAttack", now)
+			self:DamageTroop(closestTroop, damage)
+		end
+	end
+end
+
+function GameManager:CheckTimer()
+	local elapsed = tick() - self.startTime
+	local remaining
+
+	if elapsed < TroopData.MATCH_DURATION then
+		remaining = TroopData.MATCH_DURATION - elapsed
+	elseif not self.overtime then
+		-- Check if we need overtime (tied crowns)
+		if self.crowns[1] == self.crowns[2] then
+			self.overtime = true
+			remaining = TroopData.OVERTIME_DURATION
+			self.overtimeStart = tick()
+		else
+			-- Someone has more crowns, they win
+			local winner = self.crowns[1] > self.crowns[2] and 1 or 2
+			self:EndMatch(winner)
+			return
+		end
+	elseif self.overtime then
+		remaining = TroopData.OVERTIME_DURATION - (tick() - self.overtimeStart)
+		if remaining <= 0 then
+			-- Overtime ended: most crowns wins, or compare tower HP
+			if self.crowns[1] ~= self.crowns[2] then
+				local winner = self.crowns[1] > self.crowns[2] and 1 or 2
+				self:EndMatch(winner)
+			else
+				-- Compare total tower HP percentage
+				local hp1, hp2 = self:GetTotalTowerHP(1), self:GetTotalTowerHP(2)
+				if hp1 ~= hp2 then
+					self:EndMatch(hp1 > hp2 and 1 or 2)
+				else
+					self:EndMatch(0) -- draw
+				end
+			end
+			return
+		end
+	end
+
+	-- Send timer to clients
+	for _, p in ipairs(self.players) do
+		if p and p.Parent then
+			local remote = Remotes:Get("TimerUpdate")
+			if remote then
+				remote:FireClient(p, math.ceil(remaining or 0), self.overtime)
+			end
+		end
+	end
+end
+
+function GameManager:GetTotalTowerHP(playerNum)
+	local total = 0
+	local towers = self.towers[playerNum]
+	for _, t in pairs(towers) do
+		if t.alive then
+			total = total + t.hp
+		end
+	end
+	return total
+end
+
+function GameManager:EndMatch(winnerNum)
+	if self.ended then return end
+	self.ended = true
+
+	for _, p in ipairs(self.players) do
+		if p and p.Parent then
+			local remote = Remotes:Get("GameOver")
+			if remote then
+				remote:FireClient(p, {
+					winner = winnerNum,
+					crowns = self.crowns,
+					isPlayer1 = (p == self.players[1]),
+				})
+			end
+		end
+	end
+
+	-- Cleanup after delay
+	task.delay(5, function()
+		-- Destroy all troops
+		local troopsFolder = workspace:FindFirstChild("Troops")
+		if troopsFolder then
+			troopsFolder:ClearAllChildren()
+		end
+
+		-- Remove match
+		activeMatches[self.matchId] = nil
+		for _, p in ipairs(self.players) do
+			playerToMatch[p] = nil
+		end
+	end)
+end
+
+function GameManager:Update(dt)
+	if self.ended then return end
+
+	self:UpdateElixir(dt)
+	self:UpdateTroops(dt)
+	self:UpdateTowerAttacks(dt)
+	self:CheckTimer()
+end
+
+-- Static methods
+function GameManager.GetMatchForPlayer(player)
+	local matchId = playerToMatch[player]
+	if matchId then
+		return activeMatches[matchId]
+	end
+	return nil
+end
+
+function GameManager.GetActiveMatches()
+	return activeMatches
+end
+
+return GameManager
+]]></ProtectedString>
+				<string name="ScriptGuid">{C89E3922-135C-4103-88D6-C76C44BCE2B2}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">GameManager</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003a8</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="6">
+			<Properties>
+				<ProtectedString name="Source"><![CDATA[-- BrainRot Royale - Main Server Script
+-- Handles matchmaking, game loop, and player connections
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Remotes = require(ReplicatedStorage:WaitForChild("RemoteEvents"))
+local TroopData = require(ReplicatedStorage:WaitForChild("TroopData"))
+local MapGenerator = require(script.Parent:WaitForChild("MapGenerator"))
+local GameManager = require(script.Parent:WaitForChild("GameManager"))
+
+-- Initialize remotes
+Remotes:Init()
+
+-- Build the arena
+MapGenerator:BuildArena()
+
+-- Matchmaking queue
+local matchQueue = {}
+local matchIdCounter = 0
+
+-- Handle matchmaking
+local function tryMatchmake()
+	if #matchQueue >= 2 then
+		local p1 = table.remove(matchQueue, 1)
+		local p2 = table.remove(matchQueue, 1)
+
+		-- Verify both players still exist
+		if not p1.Parent or not p2.Parent then
+			if p1.Parent then table.insert(matchQueue, p1) end
+			if p2.Parent then table.insert(matchQueue, p2) end
+			return
+		end
+
+		matchIdCounter = matchIdCounter + 1
+		local match = GameManager.new(matchIdCounter, p1, p2)
+
+		-- Notify players
+		local matchFoundRemote = Remotes:Get("MatchFound")
+		if matchFoundRemote then
+			matchFoundRemote:FireClient(p1, {
+				playerNum = 1,
+				opponent = p2.Name,
+				deck = match.hands[1],
+				nextCard = match.nextCard[1],
+			})
+			matchFoundRemote:FireClient(p2, {
+				playerNum = 2,
+				opponent = p1.Name,
+				deck = match.hands[2],
+				nextCard = match.nextCard[2],
+			})
+		end
+
+		print("[BrainRot Royale] Match started: " .. p1.Name .. " vs " .. p2.Name)
+	end
+end
+
+-- Remote event handlers
+local deployRemote = Remotes:Get("DeployTroop")
+if deployRemote then
+	deployRemote.OnServerEvent:Connect(function(player, troopName, position)
+		local match = GameManager.GetMatchForPlayer(player)
+		if not match then return end
+
+		local success, err = match:DeployTroop(player, troopName, position)
+		if not success then
+			warn("[Deploy] " .. player.Name .. ": " .. (err or "unknown error"))
+		end
+	end)
+end
+
+local requestMatchRemote = Remotes:Get("RequestMatch")
+if requestMatchRemote then
+	requestMatchRemote.OnServerEvent:Connect(function(player)
+		-- Check if already in queue or match
+		if GameManager.GetMatchForPlayer(player) then return end
+		for _, p in ipairs(matchQueue) do
+			if p == player then return end
+		end
+
+		table.insert(matchQueue, player)
+		print("[Matchmaking] " .. player.Name .. " joined queue (" .. #matchQueue .. " waiting)")
+		tryMatchmake()
+	end)
+end
+
+local cancelMatchRemote = Remotes:Get("CancelMatch")
+if cancelMatchRemote then
+	cancelMatchRemote.OnServerEvent:Connect(function(player)
+		for i, p in ipairs(matchQueue) do
+			if p == player then
+				table.remove(matchQueue, i)
+				print("[Matchmaking] " .. player.Name .. " left queue")
+				break
+			end
+		end
+	end)
+end
+
+-- Handle player leaving
+Players.PlayerRemoving:Connect(function(player)
+	-- Remove from queue
+	for i, p in ipairs(matchQueue) do
+		if p == player then
+			table.remove(matchQueue, i)
+			break
+		end
+	end
+
+	-- End their active match (opponent wins)
+	local match = GameManager.GetMatchForPlayer(player)
+	if match then
+		local playerNum = match:GetPlayerNum(player)
+		if playerNum then
+			local winner = match:GetOpponent(playerNum)
+			match:EndMatch(winner)
+		end
+	end
+end)
+
+-- Main game loop
+RunService.Heartbeat:Connect(function(dt)
+	for _, match in pairs(GameManager.GetActiveMatches()) do
+		match:Update(dt)
+	end
+end)
+
+print("[BrainRot Royale] Server loaded!")
+]]></ProtectedString>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<token name="RunContext">0</token>
+				<string name="ScriptGuid">{F96A16A0-700A-47BE-ABA9-2E0D56681E06}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Main</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003aa</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="7">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- MapGenerator: Builds the arena programmatically
+-- Creates a Clash Royale-style arena with two lanes, a river, and towers
+
+local MapGenerator = {}
+
+local ARENA_WIDTH = 80
+local ARENA_LENGTH = 160
+local WALL_HEIGHT = 12
+local LANE_WIDTH = 30
+local RIVER_WIDTH = 8
+
+local function createPart(name, size, position, color, parent, anchored, material)
+	local part = Instance.new("Part")
+	part.Name = name
+	part.Size = size
+	part.Position = position
+	part.Color = color or Color3.fromRGB(128, 128, 128)
+	part.Anchored = anchored ~= false
+	part.Material = material or Enum.Material.SmoothPlastic
+	part.Parent = parent
+	return part
+end
+
+function MapGenerator:BuildArena()
+	-- Clean up old arena if exists
+	local existing = workspace:FindFirstChild("Arena")
+	if existing then
+		existing:Destroy()
+	end
+
+	local arena = Instance.new("Folder")
+	arena.Name = "Arena"
+	arena.Parent = workspace
+
+	-- Ground / Floor
+	local floor = createPart(
+		"Floor",
+		Vector3.new(ARENA_WIDTH, 1, ARENA_LENGTH),
+		Vector3.new(0, -0.5, 0),
+		Color3.fromRGB(80, 160, 80), -- green grass
+		arena,
+		true,
+		Enum.Material.Grass
+	)
+
+	-- Player 1 side (blue) - negative Z
+	local p1Floor = createPart(
+		"P1Floor",
+		Vector3.new(ARENA_WIDTH, 1.1, ARENA_LENGTH / 2 - RIVER_WIDTH / 2),
+		Vector3.new(0, -0.45, -(ARENA_LENGTH / 4 + RIVER_WIDTH / 4)),
+		Color3.fromRGB(70, 100, 170),
+		arena,
+		true,
+		Enum.Material.SmoothPlastic
+	)
+
+	-- Player 2 side (red) - positive Z
+	local p2Floor = createPart(
+		"P2Floor",
+		Vector3.new(ARENA_WIDTH, 1.1, ARENA_LENGTH / 2 - RIVER_WIDTH / 2),
+		Vector3.new(0, -0.45, ARENA_LENGTH / 4 + RIVER_WIDTH / 4),
+		Color3.fromRGB(170, 70, 70),
+		arena,
+		true,
+		Enum.Material.SmoothPlastic
+	)
+
+	-- River (center divider)
+	local river = createPart(
+		"River",
+		Vector3.new(ARENA_WIDTH, 0.5, RIVER_WIDTH),
+		Vector3.new(0, -0.25, 0),
+		Color3.fromRGB(50, 120, 220),
+		arena,
+		true,
+		Enum.Material.Water
+	)
+
+	-- Bridges (two bridges over the river for two lanes)
+	local bridgeOffset = LANE_WIDTH / 2 + 2
+	for i, xOff in ipairs({-bridgeOffset, bridgeOffset}) do
+		local bridge = createPart(
+			"Bridge" .. i,
+			Vector3.new(LANE_WIDTH - 4, 1.2, RIVER_WIDTH + 2),
+			Vector3.new(xOff, 0.1, 0),
+			Color3.fromRGB(160, 130, 80),
+			arena,
+			true,
+			Enum.Material.Wood
+		)
+	end
+
+	-- Walls (arena boundaries)
+	-- Left wall
+	createPart("WallLeft", Vector3.new(2, WALL_HEIGHT, ARENA_LENGTH), Vector3.new(-ARENA_WIDTH / 2 - 1, WALL_HEIGHT / 2, 0), Color3.fromRGB(100, 100, 100), arena, true, Enum.Material.Concrete)
+	-- Right wall
+	createPart("WallRight", Vector3.new(2, WALL_HEIGHT, ARENA_LENGTH), Vector3.new(ARENA_WIDTH / 2 + 1, WALL_HEIGHT / 2, 0), Color3.fromRGB(100, 100, 100), arena, true, Enum.Material.Concrete)
+	-- Back wall P1
+	createPart("WallBackP1", Vector3.new(ARENA_WIDTH + 4, WALL_HEIGHT, 2), Vector3.new(0, WALL_HEIGHT / 2, -ARENA_LENGTH / 2 - 1), Color3.fromRGB(60, 60, 160), arena, true, Enum.Material.Concrete)
+	-- Back wall P2
+	createPart("WallBackP2", Vector3.new(ARENA_WIDTH + 4, WALL_HEIGHT, 2), Vector3.new(0, WALL_HEIGHT / 2, ARENA_LENGTH / 2 + 1), Color3.fromRGB(160, 60, 60), arena, true, Enum.Material.Concrete)
+
+	-- Center divider (between lanes, with gap for troops to cross)
+	createPart("CenterDivider1", Vector3.new(4, 3, ARENA_LENGTH / 2 - RIVER_WIDTH / 2 - 10), Vector3.new(0, 1.5, -(ARENA_LENGTH / 4 + 5)), Color3.fromRGB(90, 90, 90), arena, true, Enum.Material.Concrete)
+	createPart("CenterDivider2", Vector3.new(4, 3, ARENA_LENGTH / 2 - RIVER_WIDTH / 2 - 10), Vector3.new(0, 1.5, ARENA_LENGTH / 4 + 5), Color3.fromRGB(90, 90, 90), arena, true, Enum.Material.Concrete)
+
+	-- Build towers
+	self:BuildTowers(arena)
+
+	-- Spawn locations
+	self:CreateSpawns(arena)
+
+	return arena
+end
+
+function MapGenerator:BuildTowers(arena)
+	local towersFolder = Instance.new("Folder")
+	towersFolder.Name = "Towers"
+	towersFolder.Parent = arena
+
+	-- Tower positions: [player][towerType] = {positions}
+	local towerConfigs = {
+		-- Player 1 (blue side, negative Z)
+		{
+			player = 1,
+			color = Color3.fromRGB(50, 80, 200),
+			princess = {
+				Vector3.new(-20, 0, -55),
+				Vector3.new(20, 0, -55),
+			},
+			king = Vector3.new(0, 0, -70),
+		},
+		-- Player 2 (red side, positive Z)
+		{
+			player = 2,
+			color = Color3.fromRGB(200, 50, 50),
+			princess = {
+				Vector3.new(-20, 0, 55),
+				Vector3.new(20, 0, 55),
+			},
+			king = Vector3.new(0, 0, 70),
+		},
+	}
+
+	for _, config in ipairs(towerConfigs) do
+		-- Princess towers
+		for i, pos in ipairs(config.princess) do
+			local tower = self:CreateTower(
+				"P" .. config.player .. "_Princess" .. i,
+				pos,
+				config.color,
+				"Princess",
+				config.player,
+				towersFolder
+			)
+		end
+
+		-- King tower
+		self:CreateTower(
+			"P" .. config.player .. "_King",
+			config.king,
+			config.color,
+			"King",
+			config.player,
+			towersFolder
+		)
+	end
+end
+
+function MapGenerator:CreateTower(name, position, color, towerType, playerNum, parent)
+	local TroopData = require(game:GetService("ReplicatedStorage"):WaitForChild("TroopData"))
+	local stats = TroopData.TOWER[towerType]
+
+	local size = towerType == "King" and Vector3.new(10, 14, 10) or Vector3.new(8, 10, 8)
+	local towerPos = position + Vector3.new(0, size.Y / 2, 0)
+
+	local tower = Instance.new("Model")
+	tower.Name = name
+
+	-- Base
+	local base = createPart("Base", Vector3.new(size.X + 2, 2, size.Z + 2), position + Vector3.new(0, 1, 0), color, tower, true, Enum.Material.Concrete)
+
+	-- Body
+	local body = createPart("Body", size, towerPos, color, tower, true, Enum.Material.SmoothPlastic)
+
+	-- Top (slightly smaller)
+	local top = createPart("Top", Vector3.new(size.X + 1, 2, size.Z + 1), position + Vector3.new(0, size.Y + 1, 0), color:Lerp(Color3.new(1, 1, 1), 0.3), tower, true, Enum.Material.SmoothPlastic)
+
+	-- Crown for king tower
+	if towerType == "King" then
+		local crown = createPart("Crown", Vector3.new(4, 3, 4), position + Vector3.new(0, size.Y + 3.5, 0), Color3.fromRGB(255, 215, 0), tower, true, Enum.Material.Neon)
+	end
+
+	-- Health billboard
+	local billboard = Instance.new("BillboardGui")
+	billboard.Name = "HealthDisplay"
+	billboard.Size = UDim2.new(4, 0, 1, 0)
+	billboard.StudsOffset = Vector3.new(0, size.Y / 2 + 4, 0)
+	billboard.AlwaysOnTop = true
+	billboard.Parent = body
+
+	local healthBar = Instance.new("Frame")
+	healthBar.Name = "Background"
+	healthBar.Size = UDim2.new(1, 0, 0.4, 0)
+	healthBar.Position = UDim2.new(0, 0, 0.3, 0)
+	healthBar.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+	healthBar.Parent = billboard
+
+	local healthFill = Instance.new("Frame")
+	healthFill.Name = "Fill"
+	healthFill.Size = UDim2.new(1, 0, 1, 0)
+	healthFill.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+	healthFill.Parent = healthBar
+
+	local nameLabel = Instance.new("TextLabel")
+	nameLabel.Name = "TowerName"
+	nameLabel.Size = UDim2.new(1, 0, 0.3, 0)
+	nameLabel.BackgroundTransparency = 1
+	nameLabel.TextColor3 = Color3.new(1, 1, 1)
+	nameLabel.TextScaled = true
+	nameLabel.Text = (towerType == "King" and "KING TOWER" or "TOWER")
+	nameLabel.Font = Enum.Font.GothamBold
+	nameLabel.Parent = billboard
+
+	-- Store tower data as attributes
+	body:SetAttribute("TowerType", towerType)
+	body:SetAttribute("PlayerNum", playerNum)
+	body:SetAttribute("MaxHP", stats.hp)
+	body:SetAttribute("HP", stats.hp)
+	body:SetAttribute("Damage", stats.damage)
+	body:SetAttribute("AttackSpeed", stats.attackSpeed)
+	body:SetAttribute("Range", stats.range)
+
+	tower.PrimaryPart = body
+	tower.Parent = parent
+	return tower
+end
+
+function MapGenerator:CreateSpawns(arena)
+	local spawns = Instance.new("Folder")
+	spawns.Name = "Spawns"
+	spawns.Parent = arena
+
+	-- Player 1 spawn (behind king tower)
+	local s1 = Instance.new("SpawnLocation")
+	s1.Name = "P1Spawn"
+	s1.Position = Vector3.new(0, 1, -75)
+	s1.Size = Vector3.new(8, 1, 8)
+	s1.Anchored = true
+	s1.Transparency = 1
+	s1.CanCollide = false
+	s1.Parent = spawns
+
+	-- Player 2 spawn
+	local s2 = Instance.new("SpawnLocation")
+	s2.Name = "P2Spawn"
+	s2.Position = Vector3.new(0, 1, 75)
+	s2.Size = Vector3.new(8, 1, 8)
+	s2.Anchored = true
+	s2.Transparency = 1
+	s2.CanCollide = false
+	s2.Parent = spawns
+end
+
+-- Get valid deploy zones for a player
+function MapGenerator:GetDeployZone(playerNum: number)
+	if playerNum == 1 then
+		-- P1 can deploy on their half (negative Z, behind the river)
+		return {
+			min = Vector3.new(-ARENA_WIDTH / 2, 0, -ARENA_LENGTH / 2),
+			max = Vector3.new(ARENA_WIDTH / 2, 0, -RIVER_WIDTH / 2),
+		}
+	else
+		return {
+			min = Vector3.new(-ARENA_WIDTH / 2, 0, RIVER_WIDTH / 2),
+			max = Vector3.new(ARENA_WIDTH / 2, 0, ARENA_LENGTH / 2),
+		}
+	end
+end
+
+return MapGenerator
+]]></ProtectedString>
+				<string name="ScriptGuid">{9D48492B-47B4-48DF-A00F-2CAED49C2F01}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">MapGenerator</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003ad</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="ServerStorage" referent="RBX3B67BC98C2164E35B1222AD1810CE268">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerStorage</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000384</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ServiceVisibilityService" referent="RBX56C212D59492434EA98F2795A0E66C3E">
+		<Properties>
+			<BinaryString name="HiddenServices">AAAAAA==</BinaryString>
+			<BinaryString name="VisibleServices">AAAAAA==</BinaryString>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServiceVisibilityService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000390</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="HttpService" referent="RBX5CF2221FC875437AA5D28371442DD8C9">
+		<Properties>
+			<bool name="HttpEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">HttpService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000393</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Lighting" referent="0">
+		<Properties>
+			<Color3 name="Ambient">
+				<R>0.300000012</R>
+				<G>0.300000012</G>
+				<B>0.349999994</B>
+			</Color3>
+			<float name="Brightness">3.13338637</float>
+			<Color3 name="ColorShift_Bottom">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<Color3 name="ColorShift_Top">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<float name="EnvironmentDiffuseScale">0</float>
+			<float name="EnvironmentSpecularScale">0</float>
+			<float name="ExposureCompensation">0</float>
+			<token name="ExtendLightRangeTo120">0</token>
+			<Color3 name="FogColor">
+				<R>0.75</R>
+				<G>0.75</G>
+				<B>0.75</B>
+			</Color3>
+			<float name="FogEnd">1000</float>
+			<float name="FogStart">0</float>
+			<float name="GeographicLatitude">41.7332993</float>
+			<bool name="GlobalShadows">false</bool>
+			<token name="LightingStyle">1</token>
+			<Color3 name="OutdoorAmbient">
+				<R>0.5</R>
+				<G>0.5</G>
+				<B>0.5</B>
+			</Color3>
+			<bool name="Outlines">true</bool>
+			<bool name="PrioritizeLightingQuality">false</bool>
+			<float name="ShadowSoftness">0.5</float>
+			<token name="Technology">1</token>
+			<string name="TimeOfDay">14:00:00</string>
+			<BinaryString name="AttributesSerialize"><![CDATA[BQAAABQAAABSQlhfQmFja3VwQnJpZ2h0bmVzcwUAAABAHgAAAFJCWF9CYWNrdXBFeHBvc3Vy
+ZUNvbXBlbnNhdGlvbgUAAAAAIQAAAFJCWF9MaWdodGluZ0NvbXBhdGliaWxpdHlNaWdyYXRl
+ZAMBJgAAAFJCWF9MaWdodGluZ1RlY2hub2xvZ3lVbmlmaWVkTWlncmF0aW9uAwEgAAAAUkJY
+X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAgAAAA==]]></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Lighting</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003a2</UniqueId>
+		</Properties>
+		<Item class="ColorGradingEffect" referent="RBX02967752046444D78B3809739C1633AC">
+			<Properties>
+				<token name="TonemapperPreset">1</token>
+				<bool name="Enabled">true</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ColorGrading</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003bd</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BloomEffect" referent="RBX536D2ED535BA437A97263B0BF02A15D9">
+			<Properties>
+				<float name="Intensity">0</float>
+				<float name="Size">24</float>
+				<float name="Threshold">0.949999988</float>
+				<bool name="Enabled">true</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Bloom</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003be</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="TestService" referent="RBX8BC8930B6262419CB7B7BCE67485163F">
+		<Properties>
+			<bool name="AutoRuns">true</bool>
+			<string name="Description"></string>
+			<bool name="ExecuteWithStudioRun">false</bool>
+			<bool name="IsPhysicsEnvironmentalThrottled">true</bool>
+			<bool name="IsSleepAllowed">true</bool>
+			<int name="NumberOfPlayers">0</int>
+			<double name="SimulateSecondsLag">0</double>
+			<bool name="ThrottlePhysicsToRealtime">true</bool>
+			<double name="Timeout">10</double>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TestService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000003d6</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VirtualInputManager" referent="RBX109FF72129164DECA325FE02E4B90CD4">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VirtualInputManager</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000041d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SerializationService" referent="RBX2CF3A9B2AF164BD5A96D0FC484A78441">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SerializationService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc8797000005d9</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoService" referent="RBX84F201C337124F358DA7C70512DC01DA">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000668</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LodDataService" referent="RBXFE305667ADEA49E59BE13702A2F6027F">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LodDataService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc879700000669</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoScreenCaptureService" referent="RBXD60636CF2F5C4FF396DC641ED2D6CF2F">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoScreenCaptureService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">12c339a86f6800ad09bc87970000066b</UniqueId>
+		</Properties>
+	</Item>
+	<SharedStrings>
+		<SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+	</SharedStrings>
+</roblox>
